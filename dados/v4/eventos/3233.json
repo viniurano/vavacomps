@@ -4583,6 +4583,544 @@
             "Omen",
             "Sage"
           ]
+        },
+        {
+          "serie_id": 795389,
+          "game_id": 299234,
+          "mapa": "Sunset",
+          "adversario": "Joblife",
+          "adversario_id": 11232,
+          "data": "2026-11-28",
+          "placar": [
+            13,
+            11
+          ],
+          "vitoria": true,
+          "rounds_ataque": 5,
+          "rounds_defesa": 8,
+          "jogadores": [
+            {
+              "nome": "MONSTEERR",
+              "id": 3127,
+              "agente": "Sage",
+              "stats": {
+                "overall": {
+                  "rating": 1.68,
+                  "acs": 226.0,
+                  "kills": 23,
+                  "deaths": 11,
+                  "assists": 4,
+                  "kd_diff": 12,
+                  "kast": 0.83,
+                  "adr": 153.0,
+                  "hs_percent": 0.25,
+                  "first_kills": 3,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 2
+                },
+                "attack": {
+                  "rating": 1.67,
+                  "acs": 209.0,
+                  "kills": 11,
+                  "deaths": 7,
+                  "assists": 1,
+                  "kd_diff": 4,
+                  "kast": 0.75,
+                  "adr": 152.0,
+                  "hs_percent": 0.39,
+                  "first_kills": 2,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 1
+                },
+                "defend": {
+                  "rating": 1.7,
+                  "acs": 245.0,
+                  "kills": 12,
+                  "deaths": 4,
+                  "assists": 3,
+                  "kd_diff": 8,
+                  "kast": 0.92,
+                  "adr": 153.0,
+                  "hs_percent": 0.16,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "Pa1ze",
+              "id": 24424,
+              "agente": "Neon",
+              "stats": {
+                "overall": {
+                  "rating": 1.25,
+                  "acs": 257.0,
+                  "kills": 21,
+                  "deaths": 19,
+                  "assists": 9,
+                  "kd_diff": 2,
+                  "kast": 0.71,
+                  "adr": 161.0,
+                  "hs_percent": 0.32,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "attack": {
+                  "rating": 1.39,
+                  "acs": 310.0,
+                  "kills": 12,
+                  "deaths": 10,
+                  "assists": 5,
+                  "kd_diff": 2,
+                  "kast": 0.67,
+                  "adr": 199.0,
+                  "hs_percent": 0.31,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                },
+                "defend": {
+                  "rating": 1.11,
+                  "acs": 204.0,
+                  "kills": 9,
+                  "deaths": 9,
+                  "assists": 4,
+                  "kd_diff": 0,
+                  "kast": 0.75,
+                  "adr": 122.0,
+                  "hs_percent": 0.35,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                }
+              }
+            },
+            {
+              "nome": "purp0",
+              "id": 1885,
+              "agente": "Chamber",
+              "stats": {
+                "overall": {
+                  "rating": 1.1,
+                  "acs": 186.0,
+                  "kills": 21,
+                  "deaths": 12,
+                  "assists": 2,
+                  "kd_diff": 9,
+                  "kast": 0.75,
+                  "adr": 112.0,
+                  "hs_percent": 0.17,
+                  "first_kills": 2,
+                  "first_deaths": 2,
+                  "fk_fd_diff": 0
+                },
+                "attack": {
+                  "rating": 0.9,
+                  "acs": 194.0,
+                  "kills": 8,
+                  "deaths": 9,
+                  "assists": 0,
+                  "kd_diff": -1,
+                  "kast": 0.58,
+                  "adr": 112.0,
+                  "hs_percent": 0.29,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 1.29,
+                  "acs": 179.0,
+                  "kills": 13,
+                  "deaths": 3,
+                  "assists": 2,
+                  "kd_diff": 10,
+                  "kast": 0.92,
+                  "adr": 112.0,
+                  "hs_percent": 0.0,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                }
+              }
+            },
+            {
+              "nome": "Fit1nho",
+              "id": 292,
+              "agente": "Fade",
+              "stats": {
+                "overall": {
+                  "rating": 0.53,
+                  "acs": 111.0,
+                  "kills": 9,
+                  "deaths": 18,
+                  "assists": 6,
+                  "kd_diff": -9,
+                  "kast": 0.63,
+                  "adr": 74.0,
+                  "hs_percent": 0.18,
+                  "first_kills": 0,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -3
+                },
+                "attack": {
+                  "rating": 0.45,
+                  "acs": 95.0,
+                  "kills": 4,
+                  "deaths": 10,
+                  "assists": 2,
+                  "kd_diff": -6,
+                  "kast": 0.42,
+                  "adr": 52.0,
+                  "hs_percent": 0.24,
+                  "first_kills": 0,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -3
+                },
+                "defend": {
+                  "rating": 0.61,
+                  "acs": 129.0,
+                  "kills": 5,
+                  "deaths": 8,
+                  "assists": 4,
+                  "kd_diff": -3,
+                  "kast": 0.83,
+                  "adr": 97.0,
+                  "hs_percent": 0.14,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                }
+              }
+            },
+            {
+              "nome": "Proxh",
+              "id": 45494,
+              "agente": "Omen",
+              "stats": {
+                "overall": {
+                  "rating": 0.51,
+                  "acs": 142.0,
+                  "kills": 12,
+                  "deaths": 20,
+                  "assists": 10,
+                  "kd_diff": -8,
+                  "kast": 0.63,
+                  "adr": 90.0,
+                  "hs_percent": 0.41,
+                  "first_kills": 3,
+                  "first_deaths": 6,
+                  "fk_fd_diff": -3
+                },
+                "attack": {
+                  "rating": 0.29,
+                  "acs": 98.0,
+                  "kills": 3,
+                  "deaths": 12,
+                  "assists": 7,
+                  "kd_diff": -9,
+                  "kast": 0.58,
+                  "adr": 67.0,
+                  "hs_percent": 0.5,
+                  "first_kills": 0,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -3
+                },
+                "defend": {
+                  "rating": 0.73,
+                  "acs": 187.0,
+                  "kills": 9,
+                  "deaths": 8,
+                  "assists": 3,
+                  "kd_diff": 1,
+                  "kast": 0.67,
+                  "adr": 113.0,
+                  "hs_percent": 0.35,
+                  "first_kills": 3,
+                  "first_deaths": 3,
+                  "fk_fd_diff": 0
+                }
+              }
+            }
+          ],
+          "composicao": [
+            "Chamber",
+            "Fade",
+            "Neon",
+            "Omen",
+            "Sage"
+          ]
+        },
+        {
+          "serie_id": 795389,
+          "game_id": 299235,
+          "mapa": "Lotus",
+          "adversario": "Joblife",
+          "adversario_id": 11232,
+          "data": "2026-11-28",
+          "placar": [
+            13,
+            4
+          ],
+          "vitoria": true,
+          "rounds_ataque": 8,
+          "rounds_defesa": 5,
+          "jogadores": [
+            {
+              "nome": "Pa1ze",
+              "id": 24424,
+              "agente": "Raze",
+              "stats": {
+                "overall": {
+                  "rating": 1.61,
+                  "acs": 356.0,
+                  "kills": 21,
+                  "deaths": 13,
+                  "assists": 8,
+                  "kd_diff": 8,
+                  "kast": 0.76,
+                  "adr": 225.0,
+                  "hs_percent": 0.34,
+                  "first_kills": 6,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 6
+                },
+                "attack": {
+                  "rating": 1.59,
+                  "acs": 346.0,
+                  "kills": 15,
+                  "deaths": 9,
+                  "assists": 5,
+                  "kd_diff": 6,
+                  "kast": 0.75,
+                  "adr": 216.0,
+                  "hs_percent": 0.38,
+                  "first_kills": 3,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 3
+                },
+                "defend": {
+                  "rating": 1.66,
+                  "acs": 383.0,
+                  "kills": 6,
+                  "deaths": 4,
+                  "assists": 3,
+                  "kd_diff": 2,
+                  "kast": 0.8,
+                  "adr": 246.0,
+                  "hs_percent": 0.27,
+                  "first_kills": 3,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 3
+                }
+              }
+            },
+            {
+              "nome": "MONSTEERR",
+              "id": 3127,
+              "agente": "Viper",
+              "stats": {
+                "overall": {
+                  "rating": 1.56,
+                  "acs": 252.0,
+                  "kills": 16,
+                  "deaths": 7,
+                  "assists": 6,
+                  "kd_diff": 9,
+                  "kast": 0.88,
+                  "adr": 170.0,
+                  "hs_percent": 0.31,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "attack": {
+                  "rating": 1.09,
+                  "acs": 185.0,
+                  "kills": 8,
+                  "deaths": 6,
+                  "assists": 3,
+                  "kd_diff": 2,
+                  "kast": 0.83,
+                  "adr": 119.0,
+                  "hs_percent": 0.5,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 2.69,
+                  "acs": 414.0,
+                  "kills": 8,
+                  "deaths": 1,
+                  "assists": 3,
+                  "kd_diff": 7,
+                  "kast": 1.0,
+                  "adr": 292.0,
+                  "hs_percent": 0.21,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                }
+              }
+            },
+            {
+              "nome": "purp0",
+              "id": 1885,
+              "agente": "Chamber",
+              "stats": {
+                "overall": {
+                  "rating": 1.07,
+                  "acs": 171.0,
+                  "kills": 12,
+                  "deaths": 9,
+                  "assists": 0,
+                  "kd_diff": 3,
+                  "kast": 0.82,
+                  "adr": 99.0,
+                  "hs_percent": 0.29,
+                  "first_kills": 4,
+                  "first_deaths": 3,
+                  "fk_fd_diff": 1
+                },
+                "attack": {
+                  "rating": 1.27,
+                  "acs": 228.0,
+                  "kills": 11,
+                  "deaths": 7,
+                  "assists": 0,
+                  "kd_diff": 4,
+                  "kast": 0.83,
+                  "adr": 127.0,
+                  "hs_percent": 0.23,
+                  "first_kills": 4,
+                  "first_deaths": 2,
+                  "fk_fd_diff": 2
+                },
+                "defend": {
+                  "rating": 0.59,
+                  "acs": 36.0,
+                  "kills": 1,
+                  "deaths": 2,
+                  "assists": 0,
+                  "kd_diff": -1,
+                  "kast": 0.8,
+                  "adr": 32.0,
+                  "hs_percent": 1.0,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                }
+              }
+            },
+            {
+              "nome": "Fit1nho",
+              "id": 292,
+              "agente": "Fade",
+              "stats": {
+                "overall": {
+                  "rating": 1.06,
+                  "acs": 158.0,
+                  "kills": 12,
+                  "deaths": 9,
+                  "assists": 6,
+                  "kd_diff": 3,
+                  "kast": 0.88,
+                  "adr": 102.0,
+                  "hs_percent": 0.24,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "attack": {
+                  "rating": 0.95,
+                  "acs": 149.0,
+                  "kills": 7,
+                  "deaths": 7,
+                  "assists": 4,
+                  "kd_diff": 0,
+                  "kast": 0.83,
+                  "adr": 96.0,
+                  "hs_percent": 0.19,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 1.33,
+                  "acs": 181.0,
+                  "kills": 5,
+                  "deaths": 2,
+                  "assists": 2,
+                  "kd_diff": 3,
+                  "kast": 1.0,
+                  "adr": 115.0,
+                  "hs_percent": 0.33,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                }
+              }
+            },
+            {
+              "nome": "Proxh",
+              "id": 45494,
+              "agente": "Omen",
+              "stats": {
+                "overall": {
+                  "rating": 0.98,
+                  "acs": 159.0,
+                  "kills": 9,
+                  "deaths": 10,
+                  "assists": 10,
+                  "kd_diff": -1,
+                  "kast": 0.82,
+                  "adr": 91.0,
+                  "hs_percent": 0.31,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                },
+                "attack": {
+                  "rating": 0.86,
+                  "acs": 125.0,
+                  "kills": 4,
+                  "deaths": 7,
+                  "assists": 6,
+                  "kd_diff": -3,
+                  "kast": 0.83,
+                  "adr": 71.0,
+                  "hs_percent": 0.25,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                },
+                "defend": {
+                  "rating": 1.25,
+                  "acs": 244.0,
+                  "kills": 5,
+                  "deaths": 3,
+                  "assists": 4,
+                  "kd_diff": 2,
+                  "kast": 0.8,
+                  "adr": 138.0,
+                  "hs_percent": 0.38,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                }
+              }
+            }
+          ],
+          "composicao": [
+            "Chamber",
+            "Fade",
+            "Omen",
+            "Raze",
+            "Viper"
+          ]
         }
       ]
     },
@@ -11326,6 +11864,813 @@
             "Neon",
             "Omen"
           ]
+        },
+        {
+          "serie_id": 795392,
+          "game_id": 299243,
+          "mapa": "Sunset",
+          "adversario": "GIANTX",
+          "adversario_id": 14419,
+          "data": "2026-11-28",
+          "placar": [
+            13,
+            8
+          ],
+          "vitoria": true,
+          "rounds_ataque": 7,
+          "rounds_defesa": 6,
+          "jogadores": [
+            {
+              "nome": "rexxtoned",
+              "id": 19526,
+              "agente": "Cypher",
+              "stats": {
+                "overall": {
+                  "rating": 1.47,
+                  "acs": 233.0,
+                  "kills": 19,
+                  "deaths": 12,
+                  "assists": 6,
+                  "kd_diff": 7,
+                  "kast": 0.76,
+                  "adr": 159.0,
+                  "hs_percent": 0.39,
+                  "first_kills": 3,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 3
+                },
+                "attack": {
+                  "rating": 2.11,
+                  "acs": 311.0,
+                  "kills": 11,
+                  "deaths": 4,
+                  "assists": 4,
+                  "kd_diff": 7,
+                  "kast": 0.89,
+                  "adr": 223.0,
+                  "hs_percent": 0.35,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 0.99,
+                  "acs": 175.0,
+                  "kills": 8,
+                  "deaths": 8,
+                  "assists": 2,
+                  "kd_diff": 0,
+                  "kast": 0.67,
+                  "adr": 110.0,
+                  "hs_percent": 0.45,
+                  "first_kills": 3,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 3
+                }
+              }
+            },
+            {
+              "nome": "iluri",
+              "id": 3674,
+              "agente": "Sova",
+              "stats": {
+                "overall": {
+                  "rating": 1.32,
+                  "acs": 261.0,
+                  "kills": 20,
+                  "deaths": 15,
+                  "assists": 5,
+                  "kd_diff": 5,
+                  "kast": 0.81,
+                  "adr": 172.0,
+                  "hs_percent": 0.42,
+                  "first_kills": 2,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 1
+                },
+                "attack": {
+                  "rating": 1.45,
+                  "acs": 252.0,
+                  "kills": 8,
+                  "deaths": 5,
+                  "assists": 4,
+                  "kd_diff": 3,
+                  "kast": 1.0,
+                  "adr": 172.0,
+                  "hs_percent": 0.3,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 1.22,
+                  "acs": 269.0,
+                  "kills": 12,
+                  "deaths": 10,
+                  "assists": 1,
+                  "kd_diff": 2,
+                  "kast": 0.67,
+                  "adr": 172.0,
+                  "hs_percent": 0.55,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "sh1n",
+              "id": 2625,
+              "agente": "Omen",
+              "stats": {
+                "overall": {
+                  "rating": 1.21,
+                  "acs": 217.0,
+                  "kills": 17,
+                  "deaths": 14,
+                  "assists": 7,
+                  "kd_diff": 3,
+                  "kast": 0.76,
+                  "adr": 136.0,
+                  "hs_percent": 0.39,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                },
+                "attack": {
+                  "rating": 1.52,
+                  "acs": 261.0,
+                  "kills": 10,
+                  "deaths": 5,
+                  "assists": 1,
+                  "kd_diff": 5,
+                  "kast": 0.78,
+                  "adr": 162.0,
+                  "hs_percent": 0.35,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 0.97,
+                  "acs": 184.0,
+                  "kills": 7,
+                  "deaths": 9,
+                  "assists": 6,
+                  "kd_diff": -2,
+                  "kast": 0.75,
+                  "adr": 117.0,
+                  "hs_percent": 0.44,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                }
+              }
+            },
+            {
+              "nome": "koshmaras",
+              "id": 23365,
+              "agente": "Neon",
+              "stats": {
+                "overall": {
+                  "rating": 0.91,
+                  "acs": 213.0,
+                  "kills": 14,
+                  "deaths": 16,
+                  "assists": 5,
+                  "kd_diff": -2,
+                  "kast": 0.71,
+                  "adr": 153.0,
+                  "hs_percent": 0.23,
+                  "first_kills": 4,
+                  "first_deaths": 3,
+                  "fk_fd_diff": 1
+                },
+                "attack": {
+                  "rating": 0.56,
+                  "acs": 145.0,
+                  "kills": 5,
+                  "deaths": 6,
+                  "assists": 0,
+                  "kd_diff": -1,
+                  "kast": 0.67,
+                  "adr": 96.0,
+                  "hs_percent": 0.21,
+                  "first_kills": 2,
+                  "first_deaths": 2,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 1.17,
+                  "acs": 264.0,
+                  "kills": 9,
+                  "deaths": 10,
+                  "assists": 5,
+                  "kd_diff": -1,
+                  "kast": 0.75,
+                  "adr": 195.0,
+                  "hs_percent": 0.23,
+                  "first_kills": 2,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "stonezy",
+              "id": 33731,
+              "agente": "Hush",
+              "stats": {
+                "overall": {
+                  "rating": 0.69,
+                  "acs": 134.0,
+                  "kills": 11,
+                  "deaths": 15,
+                  "assists": 2,
+                  "kd_diff": -4,
+                  "kast": 0.62,
+                  "adr": 87.0,
+                  "hs_percent": 0.16,
+                  "first_kills": 1,
+                  "first_deaths": 6,
+                  "fk_fd_diff": -5
+                },
+                "attack": {
+                  "rating": 0.54,
+                  "acs": 156.0,
+                  "kills": 5,
+                  "deaths": 7,
+                  "assists": 2,
+                  "kd_diff": -2,
+                  "kast": 0.67,
+                  "adr": 102.0,
+                  "hs_percent": 0.15,
+                  "first_kills": 1,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -1
+                },
+                "defend": {
+                  "rating": 0.8,
+                  "acs": 118.0,
+                  "kills": 6,
+                  "deaths": 8,
+                  "assists": 0,
+                  "kd_diff": -2,
+                  "kast": 0.58,
+                  "adr": 75.0,
+                  "hs_percent": 0.17,
+                  "first_kills": 0,
+                  "first_deaths": 4,
+                  "fk_fd_diff": -4
+                }
+              }
+            }
+          ],
+          "composicao": [
+            "Cypher",
+            "Hush",
+            "Neon",
+            "Omen",
+            "Sova"
+          ]
+        },
+        {
+          "serie_id": 795392,
+          "game_id": 299244,
+          "mapa": "Corrode",
+          "adversario": "GIANTX",
+          "adversario_id": 14419,
+          "data": "2026-11-28",
+          "placar": [
+            9,
+            13
+          ],
+          "vitoria": false,
+          "rounds_ataque": 3,
+          "rounds_defesa": 6,
+          "jogadores": [
+            {
+              "nome": "stonezy",
+              "id": 33731,
+              "agente": "Hush",
+              "stats": {
+                "overall": {
+                  "rating": 1.11,
+                  "acs": 225.0,
+                  "kills": 18,
+                  "deaths": 17,
+                  "assists": 9,
+                  "kd_diff": 1,
+                  "kast": 0.86,
+                  "adr": 157.0,
+                  "hs_percent": 0.4,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                },
+                "attack": {
+                  "rating": 0.69,
+                  "acs": 177.0,
+                  "kills": 6,
+                  "deaths": 11,
+                  "assists": 5,
+                  "kd_diff": -5,
+                  "kast": 0.83,
+                  "adr": 123.0,
+                  "hs_percent": 0.27,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 1.61,
+                  "acs": 284.0,
+                  "kills": 12,
+                  "deaths": 6,
+                  "assists": 4,
+                  "kd_diff": 6,
+                  "kast": 0.9,
+                  "adr": 198.0,
+                  "hs_percent": 0.58,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                }
+              }
+            },
+            {
+              "nome": "sh1n",
+              "id": 2625,
+              "agente": "Omen",
+              "stats": {
+                "overall": {
+                  "rating": 0.98,
+                  "acs": 167.0,
+                  "kills": 14,
+                  "deaths": 14,
+                  "assists": 4,
+                  "kd_diff": 0,
+                  "kast": 0.59,
+                  "adr": 100.0,
+                  "hs_percent": 0.38,
+                  "first_kills": 1,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -1
+                },
+                "attack": {
+                  "rating": 0.59,
+                  "acs": 133.0,
+                  "kills": 6,
+                  "deaths": 11,
+                  "assists": 3,
+                  "kd_diff": -5,
+                  "kast": 0.42,
+                  "adr": 76.0,
+                  "hs_percent": 0.19,
+                  "first_kills": 0,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -2
+                },
+                "defend": {
+                  "rating": 1.45,
+                  "acs": 210.0,
+                  "kills": 8,
+                  "deaths": 3,
+                  "assists": 1,
+                  "kd_diff": 5,
+                  "kast": 0.8,
+                  "adr": 128.0,
+                  "hs_percent": 0.56,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "koshmaras",
+              "id": 23365,
+              "agente": "Neon",
+              "stats": {
+                "overall": {
+                  "rating": 0.93,
+                  "acs": 238.0,
+                  "kills": 18,
+                  "deaths": 20,
+                  "assists": 5,
+                  "kd_diff": -2,
+                  "kast": 0.73,
+                  "adr": 139.0,
+                  "hs_percent": 0.26,
+                  "first_kills": 8,
+                  "first_deaths": 4,
+                  "fk_fd_diff": 4
+                },
+                "attack": {
+                  "rating": 0.62,
+                  "acs": 173.0,
+                  "kills": 7,
+                  "deaths": 12,
+                  "assists": 1,
+                  "kd_diff": -5,
+                  "kast": 0.5,
+                  "adr": 95.0,
+                  "hs_percent": 0.22,
+                  "first_kills": 3,
+                  "first_deaths": 3,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 1.31,
+                  "acs": 317.0,
+                  "kills": 11,
+                  "deaths": 8,
+                  "assists": 4,
+                  "kd_diff": 3,
+                  "kast": 1.0,
+                  "adr": 191.0,
+                  "hs_percent": 0.29,
+                  "first_kills": 5,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 4
+                }
+              }
+            },
+            {
+              "nome": "rexxtoned",
+              "id": 19526,
+              "agente": "Viper",
+              "stats": {
+                "overall": {
+                  "rating": 0.68,
+                  "acs": 134.0,
+                  "kills": 10,
+                  "deaths": 16,
+                  "assists": 4,
+                  "kd_diff": -6,
+                  "kast": 0.68,
+                  "adr": 94.0,
+                  "hs_percent": 0.36,
+                  "first_kills": 1,
+                  "first_deaths": 4,
+                  "fk_fd_diff": -3
+                },
+                "attack": {
+                  "rating": 0.53,
+                  "acs": 111.0,
+                  "kills": 5,
+                  "deaths": 10,
+                  "assists": 2,
+                  "kd_diff": -5,
+                  "kast": 0.58,
+                  "adr": 70.0,
+                  "hs_percent": 0.27,
+                  "first_kills": 0,
+                  "first_deaths": 4,
+                  "fk_fd_diff": -4
+                },
+                "defend": {
+                  "rating": 0.85,
+                  "acs": 163.0,
+                  "kills": 5,
+                  "deaths": 6,
+                  "assists": 2,
+                  "kd_diff": -1,
+                  "kast": 0.8,
+                  "adr": 123.0,
+                  "hs_percent": 0.45,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "iluri",
+              "id": 3674,
+              "agente": "Fade",
+              "stats": {
+                "overall": {
+                  "rating": 0.67,
+                  "acs": 119.0,
+                  "kills": 9,
+                  "deaths": 16,
+                  "assists": 5,
+                  "kd_diff": -7,
+                  "kast": 0.64,
+                  "adr": 100.0,
+                  "hs_percent": 0.34,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                },
+                "attack": {
+                  "rating": 0.55,
+                  "acs": 114.0,
+                  "kills": 4,
+                  "deaths": 11,
+                  "assists": 2,
+                  "kd_diff": -7,
+                  "kast": 0.5,
+                  "adr": 99.0,
+                  "hs_percent": 0.4,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 0.82,
+                  "acs": 127.0,
+                  "kills": 5,
+                  "deaths": 5,
+                  "assists": 3,
+                  "kd_diff": 0,
+                  "kast": 0.8,
+                  "adr": 102.0,
+                  "hs_percent": 0.3,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                }
+              }
+            }
+          ],
+          "composicao": [
+            "Fade",
+            "Hush",
+            "Neon",
+            "Omen",
+            "Viper"
+          ]
+        },
+        {
+          "serie_id": 795392,
+          "game_id": 299245,
+          "mapa": "Summit",
+          "adversario": "GIANTX",
+          "adversario_id": 14419,
+          "data": "2026-11-28",
+          "placar": [
+            13,
+            11
+          ],
+          "vitoria": true,
+          "rounds_ataque": 6,
+          "rounds_defesa": 7,
+          "jogadores": [
+            {
+              "nome": "koshmaras",
+              "id": 23365,
+              "agente": "Neon",
+              "stats": {
+                "overall": {
+                  "rating": 1.13,
+                  "acs": 275.0,
+                  "kills": 21,
+                  "deaths": 21,
+                  "assists": 7,
+                  "kd_diff": 0,
+                  "kast": 0.83,
+                  "adr": 178.0,
+                  "hs_percent": 0.28,
+                  "first_kills": 9,
+                  "first_deaths": 3,
+                  "fk_fd_diff": 6
+                },
+                "attack": {
+                  "rating": 1.07,
+                  "acs": 285.0,
+                  "kills": 10,
+                  "deaths": 11,
+                  "assists": 3,
+                  "kd_diff": -1,
+                  "kast": 0.83,
+                  "adr": 184.0,
+                  "hs_percent": 0.34,
+                  "first_kills": 5,
+                  "first_deaths": 2,
+                  "fk_fd_diff": 3
+                },
+                "defend": {
+                  "rating": 1.19,
+                  "acs": 265.0,
+                  "kills": 11,
+                  "deaths": 10,
+                  "assists": 4,
+                  "kd_diff": 1,
+                  "kast": 0.83,
+                  "adr": 172.0,
+                  "hs_percent": 0.23,
+                  "first_kills": 4,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 3
+                }
+              }
+            },
+            {
+              "nome": "stonezy",
+              "id": 33731,
+              "agente": "Hush",
+              "stats": {
+                "overall": {
+                  "rating": 1.11,
+                  "acs": 225.0,
+                  "kills": 20,
+                  "deaths": 16,
+                  "assists": 5,
+                  "kd_diff": 4,
+                  "kast": 0.79,
+                  "adr": 136.0,
+                  "hs_percent": 0.33,
+                  "first_kills": 1,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -1
+                },
+                "attack": {
+                  "rating": 1.13,
+                  "acs": 209.0,
+                  "kills": 10,
+                  "deaths": 8,
+                  "assists": 2,
+                  "kd_diff": 2,
+                  "kast": 0.83,
+                  "adr": 119.0,
+                  "hs_percent": 0.27,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                },
+                "defend": {
+                  "rating": 1.1,
+                  "acs": 242.0,
+                  "kills": 10,
+                  "deaths": 8,
+                  "assists": 3,
+                  "kd_diff": 2,
+                  "kast": 0.75,
+                  "adr": 154.0,
+                  "hs_percent": 0.38,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                }
+              }
+            },
+            {
+              "nome": "rexxtoned",
+              "id": 19526,
+              "agente": "Chamber",
+              "stats": {
+                "overall": {
+                  "rating": 1.1,
+                  "acs": 172.0,
+                  "kills": 14,
+                  "deaths": 12,
+                  "assists": 4,
+                  "kd_diff": 2,
+                  "kast": 0.88,
+                  "adr": 113.0,
+                  "hs_percent": 0.32,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                },
+                "attack": {
+                  "rating": 0.6,
+                  "acs": 107.0,
+                  "kills": 4,
+                  "deaths": 7,
+                  "assists": 2,
+                  "kd_diff": -3,
+                  "kast": 0.75,
+                  "adr": 81.0,
+                  "hs_percent": 0.38,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                },
+                "defend": {
+                  "rating": 1.59,
+                  "acs": 237.0,
+                  "kills": 10,
+                  "deaths": 5,
+                  "assists": 2,
+                  "kd_diff": 5,
+                  "kast": 1.0,
+                  "adr": 145.0,
+                  "hs_percent": 0.29,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "iluri",
+              "id": 3674,
+              "agente": "Fade",
+              "stats": {
+                "overall": {
+                  "rating": 0.94,
+                  "acs": 154.0,
+                  "kills": 14,
+                  "deaths": 13,
+                  "assists": 5,
+                  "kd_diff": 1,
+                  "kast": 0.83,
+                  "adr": 104.0,
+                  "hs_percent": 0.35,
+                  "first_kills": 3,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 3
+                },
+                "attack": {
+                  "rating": 0.84,
+                  "acs": 119.0,
+                  "kills": 5,
+                  "deaths": 7,
+                  "assists": 4,
+                  "kd_diff": -2,
+                  "kast": 0.67,
+                  "adr": 84.0,
+                  "hs_percent": 0.25,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                },
+                "defend": {
+                  "rating": 1.04,
+                  "acs": 190.0,
+                  "kills": 9,
+                  "deaths": 6,
+                  "assists": 1,
+                  "kd_diff": 3,
+                  "kast": 1.0,
+                  "adr": 123.0,
+                  "hs_percent": 0.44,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                }
+              }
+            },
+            {
+              "nome": "sh1n",
+              "id": 2625,
+              "agente": "Omen",
+              "stats": {
+                "overall": {
+                  "rating": 0.81,
+                  "acs": 163.0,
+                  "kills": 13,
+                  "deaths": 18,
+                  "assists": 12,
+                  "kd_diff": -5,
+                  "kast": 0.75,
+                  "adr": 97.0,
+                  "hs_percent": 0.35,
+                  "first_kills": 2,
+                  "first_deaths": 2,
+                  "fk_fd_diff": 0
+                },
+                "attack": {
+                  "rating": 0.72,
+                  "acs": 141.0,
+                  "kills": 7,
+                  "deaths": 9,
+                  "assists": 1,
+                  "kd_diff": -2,
+                  "kast": 0.67,
+                  "adr": 82.0,
+                  "hs_percent": 0.55,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 0.9,
+                  "acs": 185.0,
+                  "kills": 6,
+                  "deaths": 9,
+                  "assists": 11,
+                  "kd_diff": -3,
+                  "kast": 0.83,
+                  "adr": 112.0,
+                  "hs_percent": 0.26,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                }
+              }
+            }
+          ],
+          "composicao": [
+            "Chamber",
+            "Fade",
+            "Hush",
+            "Neon",
+            "Omen"
+          ]
         }
       ]
     },
@@ -15911,6 +17256,813 @@
             "Omen",
             "Sova"
           ]
+        },
+        {
+          "serie_id": 795392,
+          "game_id": 299243,
+          "mapa": "Sunset",
+          "adversario": "Enterprise Esports",
+          "adversario_id": 876,
+          "data": "2026-11-28",
+          "placar": [
+            8,
+            13
+          ],
+          "vitoria": false,
+          "rounds_ataque": 6,
+          "rounds_defesa": 2,
+          "jogadores": [
+            {
+              "nome": "Vitie",
+              "id": 22617,
+              "agente": "Kayo",
+              "stats": {
+                "overall": {
+                  "rating": 1.4,
+                  "acs": 274.0,
+                  "kills": 22,
+                  "deaths": 15,
+                  "assists": 7,
+                  "kd_diff": 7,
+                  "kast": 0.81,
+                  "adr": 179.0,
+                  "hs_percent": 0.13,
+                  "first_kills": 2,
+                  "first_deaths": 2,
+                  "fk_fd_diff": 0
+                },
+                "attack": {
+                  "rating": 1.65,
+                  "acs": 282.0,
+                  "kills": 14,
+                  "deaths": 7,
+                  "assists": 4,
+                  "kd_diff": 7,
+                  "kast": 0.83,
+                  "adr": 191.0,
+                  "hs_percent": 0.11,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                },
+                "defend": {
+                  "rating": 1.07,
+                  "acs": 265.0,
+                  "kills": 8,
+                  "deaths": 8,
+                  "assists": 3,
+                  "kd_diff": 0,
+                  "kast": 0.78,
+                  "adr": 164.0,
+                  "hs_percent": 0.17,
+                  "first_kills": 2,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "globeX",
+              "id": 40004,
+              "agente": "Neon",
+              "stats": {
+                "overall": {
+                  "rating": 1.23,
+                  "acs": 290.0,
+                  "kills": 18,
+                  "deaths": 17,
+                  "assists": 12,
+                  "kd_diff": 1,
+                  "kast": 0.86,
+                  "adr": 202.0,
+                  "hs_percent": 0.25,
+                  "first_kills": 5,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 5
+                },
+                "attack": {
+                  "rating": 1.07,
+                  "acs": 248.0,
+                  "kills": 9,
+                  "deaths": 9,
+                  "assists": 7,
+                  "kd_diff": 0,
+                  "kast": 0.92,
+                  "adr": 172.0,
+                  "hs_percent": 0.3,
+                  "first_kills": 3,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 3
+                },
+                "defend": {
+                  "rating": 1.46,
+                  "acs": 347.0,
+                  "kills": 9,
+                  "deaths": 8,
+                  "assists": 5,
+                  "kd_diff": 1,
+                  "kast": 0.78,
+                  "adr": 241.0,
+                  "hs_percent": 0.23,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                }
+              }
+            },
+            {
+              "nome": "sickrey",
+              "id": 5795,
+              "agente": "Sova",
+              "stats": {
+                "overall": {
+                  "rating": 0.7,
+                  "acs": 152.0,
+                  "kills": 11,
+                  "deaths": 16,
+                  "assists": 7,
+                  "kd_diff": -5,
+                  "kast": 0.71,
+                  "adr": 116.0,
+                  "hs_percent": 0.24,
+                  "first_kills": 2,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 1
+                },
+                "attack": {
+                  "rating": 0.68,
+                  "acs": 153.0,
+                  "kills": 6,
+                  "deaths": 8,
+                  "assists": 5,
+                  "kd_diff": -2,
+                  "kast": 0.75,
+                  "adr": 104.0,
+                  "hs_percent": 0.16,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 0.74,
+                  "acs": 151.0,
+                  "kills": 5,
+                  "deaths": 8,
+                  "assists": 2,
+                  "kd_diff": -3,
+                  "kast": 0.67,
+                  "adr": 131.0,
+                  "hs_percent": 0.36,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "ZachKappa",
+              "id": 38424,
+              "agente": "Omen",
+              "stats": {
+                "overall": {
+                  "rating": 0.61,
+                  "acs": 139.0,
+                  "kills": 11,
+                  "deaths": 17,
+                  "assists": 8,
+                  "kd_diff": -6,
+                  "kast": 0.62,
+                  "adr": 82.0,
+                  "hs_percent": 0.29,
+                  "first_kills": 1,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -2
+                },
+                "attack": {
+                  "rating": 0.78,
+                  "acs": 205.0,
+                  "kills": 9,
+                  "deaths": 10,
+                  "assists": 6,
+                  "kd_diff": -1,
+                  "kast": 0.83,
+                  "adr": 116.0,
+                  "hs_percent": 0.25,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 0.38,
+                  "acs": 51.0,
+                  "kills": 2,
+                  "deaths": 7,
+                  "assists": 2,
+                  "kd_diff": -5,
+                  "kast": 0.33,
+                  "adr": 36.0,
+                  "hs_percent": 0.5,
+                  "first_kills": 0,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -2
+                }
+              }
+            },
+            {
+              "nome": "wackie",
+              "id": 7162,
+              "agente": "Cypher",
+              "stats": {
+                "overall": {
+                  "rating": 0.6,
+                  "acs": 131.0,
+                  "kills": 10,
+                  "deaths": 16,
+                  "assists": 8,
+                  "kd_diff": -6,
+                  "kast": 0.62,
+                  "adr": 73.0,
+                  "hs_percent": 0.23,
+                  "first_kills": 1,
+                  "first_deaths": 4,
+                  "fk_fd_diff": -3
+                },
+                "attack": {
+                  "rating": 0.85,
+                  "acs": 166.0,
+                  "kills": 7,
+                  "deaths": 8,
+                  "assists": 6,
+                  "kd_diff": -1,
+                  "kast": 0.67,
+                  "adr": 89.0,
+                  "hs_percent": 0.36,
+                  "first_kills": 1,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -2
+                },
+                "defend": {
+                  "rating": 0.26,
+                  "acs": 84.0,
+                  "kills": 3,
+                  "deaths": 8,
+                  "assists": 2,
+                  "kd_diff": -5,
+                  "kast": 0.56,
+                  "adr": 52.0,
+                  "hs_percent": 0.08,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                }
+              }
+            }
+          ],
+          "composicao": [
+            "Cypher",
+            "Kayo",
+            "Neon",
+            "Omen",
+            "Sova"
+          ]
+        },
+        {
+          "serie_id": 795392,
+          "game_id": 299244,
+          "mapa": "Corrode",
+          "adversario": "Enterprise Esports",
+          "adversario_id": 876,
+          "data": "2026-11-28",
+          "placar": [
+            13,
+            9
+          ],
+          "vitoria": true,
+          "rounds_ataque": 4,
+          "rounds_defesa": 9,
+          "jogadores": [
+            {
+              "nome": "globeX",
+              "id": 40004,
+              "agente": "Neon",
+              "stats": {
+                "overall": {
+                  "rating": 1.3,
+                  "acs": 238.0,
+                  "kills": 21,
+                  "deaths": 14,
+                  "assists": 4,
+                  "kd_diff": 7,
+                  "kast": 0.73,
+                  "adr": 144.0,
+                  "hs_percent": 0.23,
+                  "first_kills": 1,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -1
+                },
+                "attack": {
+                  "rating": 1.53,
+                  "acs": 283.0,
+                  "kills": 11,
+                  "deaths": 7,
+                  "assists": 1,
+                  "kd_diff": 4,
+                  "kast": 0.6,
+                  "adr": 175.0,
+                  "hs_percent": 0.22,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                },
+                "defend": {
+                  "rating": 1.12,
+                  "acs": 202.0,
+                  "kills": 10,
+                  "deaths": 7,
+                  "assists": 3,
+                  "kd_diff": 3,
+                  "kast": 0.83,
+                  "adr": 118.0,
+                  "hs_percent": 0.24,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                }
+              }
+            },
+            {
+              "nome": "sickrey",
+              "id": 5795,
+              "agente": "Fade",
+              "stats": {
+                "overall": {
+                  "rating": 1.13,
+                  "acs": 197.0,
+                  "kills": 15,
+                  "deaths": 12,
+                  "assists": 11,
+                  "kd_diff": 3,
+                  "kast": 0.73,
+                  "adr": 141.0,
+                  "hs_percent": 0.3,
+                  "first_kills": 2,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 1
+                },
+                "attack": {
+                  "rating": 0.91,
+                  "acs": 185.0,
+                  "kills": 5,
+                  "deaths": 8,
+                  "assists": 9,
+                  "kd_diff": -3,
+                  "kast": 0.6,
+                  "adr": 123.0,
+                  "hs_percent": 0.3,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 1.31,
+                  "acs": 207.0,
+                  "kills": 10,
+                  "deaths": 4,
+                  "assists": 2,
+                  "kd_diff": 6,
+                  "kast": 0.83,
+                  "adr": 157.0,
+                  "hs_percent": 0.3,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "ZachKappa",
+              "id": 38424,
+              "agente": "Hush",
+              "stats": {
+                "overall": {
+                  "rating": 1.13,
+                  "acs": 254.0,
+                  "kills": 18,
+                  "deaths": 14,
+                  "assists": 8,
+                  "kd_diff": 4,
+                  "kast": 0.86,
+                  "adr": 180.0,
+                  "hs_percent": 0.22,
+                  "first_kills": 5,
+                  "first_deaths": 5,
+                  "fk_fd_diff": 0
+                },
+                "attack": {
+                  "rating": 0.49,
+                  "acs": 169.0,
+                  "kills": 5,
+                  "deaths": 9,
+                  "assists": 4,
+                  "kd_diff": -4,
+                  "kast": 0.8,
+                  "adr": 126.0,
+                  "hs_percent": 0.2,
+                  "first_kills": 2,
+                  "first_deaths": 4,
+                  "fk_fd_diff": -2
+                },
+                "defend": {
+                  "rating": 1.66,
+                  "acs": 325.0,
+                  "kills": 13,
+                  "deaths": 5,
+                  "assists": 4,
+                  "kd_diff": 8,
+                  "kast": 0.92,
+                  "adr": 225.0,
+                  "hs_percent": 0.23,
+                  "first_kills": 3,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 2
+                }
+              }
+            },
+            {
+              "nome": "Vitie",
+              "id": 22617,
+              "agente": "Omen",
+              "stats": {
+                "overall": {
+                  "rating": 1.06,
+                  "acs": 184.0,
+                  "kills": 13,
+                  "deaths": 16,
+                  "assists": 13,
+                  "kd_diff": -3,
+                  "kast": 0.86,
+                  "adr": 131.0,
+                  "hs_percent": 0.23,
+                  "first_kills": 2,
+                  "first_deaths": 2,
+                  "fk_fd_diff": 0
+                },
+                "attack": {
+                  "rating": 0.67,
+                  "acs": 111.0,
+                  "kills": 3,
+                  "deaths": 9,
+                  "assists": 5,
+                  "kd_diff": -6,
+                  "kast": 0.7,
+                  "adr": 91.0,
+                  "hs_percent": 0.15,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                },
+                "defend": {
+                  "rating": 1.39,
+                  "acs": 246.0,
+                  "kills": 10,
+                  "deaths": 7,
+                  "assists": 8,
+                  "kd_diff": 3,
+                  "kast": 1.0,
+                  "adr": 165.0,
+                  "hs_percent": 0.28,
+                  "first_kills": 2,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "wackie",
+              "id": 7162,
+              "agente": "Viper",
+              "stats": {
+                "overall": {
+                  "rating": 1.06,
+                  "acs": 198.0,
+                  "kills": 16,
+                  "deaths": 13,
+                  "assists": 4,
+                  "kd_diff": 3,
+                  "kast": 0.86,
+                  "adr": 127.0,
+                  "hs_percent": 0.33,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                },
+                "attack": {
+                  "rating": 0.61,
+                  "acs": 136.0,
+                  "kills": 4,
+                  "deaths": 8,
+                  "assists": 2,
+                  "kd_diff": -4,
+                  "kast": 0.7,
+                  "adr": 89.0,
+                  "hs_percent": 0.31,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 1.43,
+                  "acs": 250.0,
+                  "kills": 12,
+                  "deaths": 5,
+                  "assists": 2,
+                  "kd_diff": 7,
+                  "kast": 1.0,
+                  "adr": 159.0,
+                  "hs_percent": 0.33,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                }
+              }
+            }
+          ],
+          "composicao": [
+            "Fade",
+            "Hush",
+            "Neon",
+            "Omen",
+            "Viper"
+          ]
+        },
+        {
+          "serie_id": 795392,
+          "game_id": 299245,
+          "mapa": "Summit",
+          "adversario": "Enterprise Esports",
+          "adversario_id": 876,
+          "data": "2026-11-28",
+          "placar": [
+            11,
+            13
+          ],
+          "vitoria": false,
+          "rounds_ataque": 5,
+          "rounds_defesa": 6,
+          "jogadores": [
+            {
+              "nome": "Vitie",
+              "id": 22617,
+              "agente": "Omen",
+              "stats": {
+                "overall": {
+                  "rating": 1.3,
+                  "acs": 192.0,
+                  "kills": 14,
+                  "deaths": 12,
+                  "assists": 14,
+                  "kd_diff": 2,
+                  "kast": 0.92,
+                  "adr": 135.0,
+                  "hs_percent": 0.24,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                },
+                "attack": {
+                  "rating": 1.1,
+                  "acs": 165.0,
+                  "kills": 6,
+                  "deaths": 8,
+                  "assists": 6,
+                  "kd_diff": -2,
+                  "kast": 0.92,
+                  "adr": 107.0,
+                  "hs_percent": 0.23,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                },
+                "defend": {
+                  "rating": 1.51,
+                  "acs": 219.0,
+                  "kills": 8,
+                  "deaths": 4,
+                  "assists": 8,
+                  "kd_diff": 4,
+                  "kast": 0.92,
+                  "adr": 163.0,
+                  "hs_percent": 0.24,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "wackie",
+              "id": 7162,
+              "agente": "Sage",
+              "stats": {
+                "overall": {
+                  "rating": 1.21,
+                  "acs": 256.0,
+                  "kills": 22,
+                  "deaths": 16,
+                  "assists": 5,
+                  "kd_diff": 6,
+                  "kast": 0.79,
+                  "adr": 162.0,
+                  "hs_percent": 0.35,
+                  "first_kills": 2,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -1
+                },
+                "attack": {
+                  "rating": 1.32,
+                  "acs": 282.0,
+                  "kills": 13,
+                  "deaths": 9,
+                  "assists": 1,
+                  "kd_diff": 4,
+                  "kast": 0.75,
+                  "adr": 172.0,
+                  "hs_percent": 0.29,
+                  "first_kills": 2,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 1
+                },
+                "defend": {
+                  "rating": 1.1,
+                  "acs": 231.0,
+                  "kills": 9,
+                  "deaths": 7,
+                  "assists": 4,
+                  "kd_diff": 2,
+                  "kast": 0.83,
+                  "adr": 153.0,
+                  "hs_percent": 0.44,
+                  "first_kills": 0,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -2
+                }
+              }
+            },
+            {
+              "nome": "ZachKappa",
+              "id": 38424,
+              "agente": "Chamber",
+              "stats": {
+                "overall": {
+                  "rating": 0.92,
+                  "acs": 189.0,
+                  "kills": 17,
+                  "deaths": 16,
+                  "assists": 4,
+                  "kd_diff": 1,
+                  "kast": 0.67,
+                  "adr": 136.0,
+                  "hs_percent": 0.26,
+                  "first_kills": 1,
+                  "first_deaths": 5,
+                  "fk_fd_diff": -4
+                },
+                "attack": {
+                  "rating": 0.28,
+                  "acs": 70.0,
+                  "kills": 3,
+                  "deaths": 10,
+                  "assists": 3,
+                  "kd_diff": -7,
+                  "kast": 0.5,
+                  "adr": 63.0,
+                  "hs_percent": 0.1,
+                  "first_kills": 0,
+                  "first_deaths": 4,
+                  "fk_fd_diff": -4
+                },
+                "defend": {
+                  "rating": 1.57,
+                  "acs": 310.0,
+                  "kills": 14,
+                  "deaths": 6,
+                  "assists": 1,
+                  "kd_diff": 8,
+                  "kast": 0.83,
+                  "adr": 209.0,
+                  "hs_percent": 0.33,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                }
+              }
+            },
+            {
+              "nome": "sickrey",
+              "id": 5795,
+              "agente": "Fade",
+              "stats": {
+                "overall": {
+                  "rating": 0.73,
+                  "acs": 150.0,
+                  "kills": 13,
+                  "deaths": 16,
+                  "assists": 5,
+                  "kd_diff": -3,
+                  "kast": 0.67,
+                  "adr": 100.0,
+                  "hs_percent": 0.36,
+                  "first_kills": 1,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -1
+                },
+                "attack": {
+                  "rating": 1.07,
+                  "acs": 223.0,
+                  "kills": 10,
+                  "deaths": 8,
+                  "assists": 2,
+                  "kd_diff": 2,
+                  "kast": 0.67,
+                  "adr": 142.0,
+                  "hs_percent": 0.5,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 0.38,
+                  "acs": 78.0,
+                  "kills": 3,
+                  "deaths": 8,
+                  "assists": 3,
+                  "kd_diff": -5,
+                  "kast": 0.67,
+                  "adr": 58.0,
+                  "hs_percent": 0.15,
+                  "first_kills": 1,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -1
+                }
+              }
+            },
+            {
+              "nome": "globeX",
+              "id": 40004,
+              "agente": "Neon",
+              "stats": {
+                "overall": {
+                  "rating": 0.45,
+                  "acs": 166.0,
+                  "kills": 14,
+                  "deaths": 22,
+                  "assists": 6,
+                  "kd_diff": -8,
+                  "kast": 0.79,
+                  "adr": 125.0,
+                  "hs_percent": 0.28,
+                  "first_kills": 1,
+                  "first_deaths": 7,
+                  "fk_fd_diff": -6
+                },
+                "attack": {
+                  "rating": 0.48,
+                  "acs": 162.0,
+                  "kills": 6,
+                  "deaths": 11,
+                  "assists": 5,
+                  "kd_diff": -5,
+                  "kast": 0.75,
+                  "adr": 124.0,
+                  "hs_percent": 0.24,
+                  "first_kills": 0,
+                  "first_deaths": 4,
+                  "fk_fd_diff": -4
+                },
+                "defend": {
+                  "rating": 0.43,
+                  "acs": 171.0,
+                  "kills": 8,
+                  "deaths": 11,
+                  "assists": 1,
+                  "kd_diff": -3,
+                  "kast": 0.83,
+                  "adr": 126.0,
+                  "hs_percent": 0.35,
+                  "first_kills": 1,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -2
+                }
+              }
+            }
+          ],
+          "composicao": [
+            "Chamber",
+            "Fade",
+            "Neon",
+            "Omen",
+            "Sage"
+          ]
         }
       ]
     },
@@ -17799,6 +19951,544 @@
             "Omen",
             "Phoenix",
             "Sova"
+          ]
+        },
+        {
+          "serie_id": 795389,
+          "game_id": 299234,
+          "mapa": "Sunset",
+          "adversario": "Barça eSports",
+          "adversario_id": 14461,
+          "data": "2026-11-28",
+          "placar": [
+            11,
+            13
+          ],
+          "vitoria": false,
+          "rounds_ataque": 4,
+          "rounds_defesa": 7,
+          "jogadores": [
+            {
+              "nome": "westside",
+              "id": 34684,
+              "agente": "Chamber",
+              "stats": {
+                "overall": {
+                  "rating": 1.75,
+                  "acs": 257.0,
+                  "kills": 23,
+                  "deaths": 11,
+                  "assists": 1,
+                  "kd_diff": 12,
+                  "kast": 0.92,
+                  "adr": 154.0,
+                  "hs_percent": 0.32,
+                  "first_kills": 5,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 5
+                },
+                "attack": {
+                  "rating": 1.63,
+                  "acs": 220.0,
+                  "kills": 9,
+                  "deaths": 5,
+                  "assists": 1,
+                  "kd_diff": 4,
+                  "kast": 0.92,
+                  "adr": 125.0,
+                  "hs_percent": 0.3,
+                  "first_kills": 3,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 3
+                },
+                "defend": {
+                  "rating": 1.86,
+                  "acs": 295.0,
+                  "kills": 14,
+                  "deaths": 6,
+                  "assists": 0,
+                  "kd_diff": 8,
+                  "kast": 0.92,
+                  "adr": 182.0,
+                  "hs_percent": 0.33,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                }
+              }
+            },
+            {
+              "nome": "al0rante",
+              "id": 5292,
+              "agente": "Omen",
+              "stats": {
+                "overall": {
+                  "rating": 0.97,
+                  "acs": 191.0,
+                  "kills": 19,
+                  "deaths": 18,
+                  "assists": 10,
+                  "kd_diff": 1,
+                  "kast": 0.71,
+                  "adr": 129.0,
+                  "hs_percent": 0.38,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "attack": {
+                  "rating": 0.93,
+                  "acs": 181.0,
+                  "kills": 8,
+                  "deaths": 9,
+                  "assists": 1,
+                  "kd_diff": -1,
+                  "kast": 0.67,
+                  "adr": 108.0,
+                  "hs_percent": 0.47,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                },
+                "defend": {
+                  "rating": 1.01,
+                  "acs": 201.0,
+                  "kills": 11,
+                  "deaths": 9,
+                  "assists": 9,
+                  "kd_diff": 2,
+                  "kast": 0.75,
+                  "adr": 150.0,
+                  "hs_percent": 0.33,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "hoody",
+              "id": 2690,
+              "agente": "Sova",
+              "stats": {
+                "overall": {
+                  "rating": 0.81,
+                  "acs": 133.0,
+                  "kills": 11,
+                  "deaths": 17,
+                  "assists": 10,
+                  "kd_diff": -6,
+                  "kast": 0.71,
+                  "adr": 113.0,
+                  "hs_percent": 0.21,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "attack": {
+                  "rating": 0.62,
+                  "acs": 80.0,
+                  "kills": 3,
+                  "deaths": 8,
+                  "assists": 3,
+                  "kd_diff": -5,
+                  "kast": 0.67,
+                  "adr": 61.0,
+                  "hs_percent": 0.43,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 1.0,
+                  "acs": 186.0,
+                  "kills": 8,
+                  "deaths": 9,
+                  "assists": 7,
+                  "kd_diff": -1,
+                  "kast": 0.75,
+                  "adr": 165.0,
+                  "hs_percent": 0.16,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                }
+              }
+            },
+            {
+              "nome": "Sevire",
+              "id": 11322,
+              "agente": "Sage",
+              "stats": {
+                "overall": {
+                  "rating": 0.67,
+                  "acs": 135.0,
+                  "kills": 11,
+                  "deaths": 18,
+                  "assists": 5,
+                  "kd_diff": -7,
+                  "kast": 0.63,
+                  "adr": 89.0,
+                  "hs_percent": 0.32,
+                  "first_kills": 3,
+                  "first_deaths": 5,
+                  "fk_fd_diff": -2
+                },
+                "attack": {
+                  "rating": 0.61,
+                  "acs": 78.0,
+                  "kills": 3,
+                  "deaths": 8,
+                  "assists": 3,
+                  "kd_diff": -5,
+                  "kast": 0.58,
+                  "adr": 57.0,
+                  "hs_percent": 0.5,
+                  "first_kills": 1,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -2
+                },
+                "defend": {
+                  "rating": 0.73,
+                  "acs": 192.0,
+                  "kills": 8,
+                  "deaths": 10,
+                  "assists": 2,
+                  "kd_diff": -2,
+                  "kast": 0.67,
+                  "adr": 121.0,
+                  "hs_percent": 0.26,
+                  "first_kills": 2,
+                  "first_deaths": 2,
+                  "fk_fd_diff": 0
+                }
+              }
+            },
+            {
+              "nome": "WanZeru",
+              "id": 39682,
+              "agente": "Neon",
+              "stats": {
+                "overall": {
+                  "rating": 0.49,
+                  "acs": 157.0,
+                  "kills": 16,
+                  "deaths": 22,
+                  "assists": 5,
+                  "kd_diff": -6,
+                  "kast": 0.5,
+                  "adr": 107.0,
+                  "hs_percent": 0.28,
+                  "first_kills": 3,
+                  "first_deaths": 2,
+                  "fk_fd_diff": 1
+                },
+                "attack": {
+                  "rating": 0.28,
+                  "acs": 66.0,
+                  "kills": 2,
+                  "deaths": 10,
+                  "assists": 2,
+                  "kd_diff": -8,
+                  "kast": 0.42,
+                  "adr": 50.0,
+                  "hs_percent": 0.33,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 0.71,
+                  "acs": 250.0,
+                  "kills": 14,
+                  "deaths": 12,
+                  "assists": 3,
+                  "kd_diff": 2,
+                  "kast": 0.58,
+                  "adr": 165.0,
+                  "hs_percent": 0.26,
+                  "first_kills": 2,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 1
+                }
+              }
+            }
+          ],
+          "composicao": [
+            "Chamber",
+            "Neon",
+            "Omen",
+            "Sage",
+            "Sova"
+          ]
+        },
+        {
+          "serie_id": 795389,
+          "game_id": 299235,
+          "mapa": "Lotus",
+          "adversario": "Barça eSports",
+          "adversario_id": 14461,
+          "data": "2026-11-28",
+          "placar": [
+            4,
+            13
+          ],
+          "vitoria": false,
+          "rounds_ataque": 0,
+          "rounds_defesa": 4,
+          "jogadores": [
+            {
+              "nome": "westside",
+              "id": 34684,
+              "agente": "Chamber",
+              "stats": {
+                "overall": {
+                  "rating": 1.29,
+                  "acs": 252.0,
+                  "kills": 16,
+                  "deaths": 11,
+                  "assists": 0,
+                  "kd_diff": 5,
+                  "kast": 0.71,
+                  "adr": 154.0,
+                  "hs_percent": 0.43,
+                  "first_kills": 4,
+                  "first_deaths": 3,
+                  "fk_fd_diff": 1
+                },
+                "attack": {
+                  "rating": 1.15,
+                  "acs": 278.0,
+                  "kills": 5,
+                  "deaths": 5,
+                  "assists": 0,
+                  "kd_diff": 0,
+                  "kast": 0.6,
+                  "adr": 160.0,
+                  "hs_percent": 0.57,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 1.35,
+                  "acs": 242.0,
+                  "kills": 11,
+                  "deaths": 6,
+                  "assists": 0,
+                  "kd_diff": 5,
+                  "kast": 0.75,
+                  "adr": 151.0,
+                  "hs_percent": 0.38,
+                  "first_kills": 3,
+                  "first_deaths": 2,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "al0rante",
+              "id": 5292,
+              "agente": "Viper",
+              "stats": {
+                "overall": {
+                  "rating": 0.72,
+                  "acs": 183.0,
+                  "kills": 10,
+                  "deaths": 14,
+                  "assists": 4,
+                  "kd_diff": -4,
+                  "kast": 0.76,
+                  "adr": 127.0,
+                  "hs_percent": 0.44,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                },
+                "attack": {
+                  "rating": 0.23,
+                  "acs": 69.0,
+                  "kills": 1,
+                  "deaths": 5,
+                  "assists": 2,
+                  "kd_diff": -4,
+                  "kast": 0.6,
+                  "adr": 58.0,
+                  "hs_percent": 0.25,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                },
+                "defend": {
+                  "rating": 0.93,
+                  "acs": 232.0,
+                  "kills": 9,
+                  "deaths": 9,
+                  "assists": 2,
+                  "kd_diff": 0,
+                  "kast": 0.83,
+                  "adr": 156.0,
+                  "hs_percent": 0.48,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                }
+              }
+            },
+            {
+              "nome": "hoody",
+              "id": 2690,
+              "agente": "Fade",
+              "stats": {
+                "overall": {
+                  "rating": 0.7,
+                  "acs": 132.0,
+                  "kills": 8,
+                  "deaths": 13,
+                  "assists": 3,
+                  "kd_diff": -5,
+                  "kast": 0.53,
+                  "adr": 102.0,
+                  "hs_percent": 0.35,
+                  "first_kills": 0,
+                  "first_deaths": 4,
+                  "fk_fd_diff": -4
+                },
+                "attack": {
+                  "rating": 0.43,
+                  "acs": 143.0,
+                  "kills": 2,
+                  "deaths": 5,
+                  "assists": 1,
+                  "kd_diff": -3,
+                  "kast": 0.8,
+                  "adr": 107.0,
+                  "hs_percent": 0.43,
+                  "first_kills": 0,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -2
+                },
+                "defend": {
+                  "rating": 0.81,
+                  "acs": 128.0,
+                  "kills": 6,
+                  "deaths": 8,
+                  "assists": 2,
+                  "kd_diff": -2,
+                  "kast": 0.42,
+                  "adr": 100.0,
+                  "hs_percent": 0.31,
+                  "first_kills": 0,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -2
+                }
+              }
+            },
+            {
+              "nome": "WanZeru",
+              "id": 39682,
+              "agente": "Raze",
+              "stats": {
+                "overall": {
+                  "rating": 0.49,
+                  "acs": 160.0,
+                  "kills": 8,
+                  "deaths": 16,
+                  "assists": 3,
+                  "kd_diff": -8,
+                  "kast": 0.65,
+                  "adr": 105.0,
+                  "hs_percent": 0.26,
+                  "first_kills": 0,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -3
+                },
+                "attack": {
+                  "rating": 0.49,
+                  "acs": 168.0,
+                  "kills": 3,
+                  "deaths": 5,
+                  "assists": 0,
+                  "kd_diff": -2,
+                  "kast": 0.4,
+                  "adr": 96.0,
+                  "hs_percent": 0.29,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 0.48,
+                  "acs": 158.0,
+                  "kills": 5,
+                  "deaths": 11,
+                  "assists": 3,
+                  "kd_diff": -6,
+                  "kast": 0.75,
+                  "adr": 109.0,
+                  "hs_percent": 0.25,
+                  "first_kills": 0,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -3
+                }
+              }
+            },
+            {
+              "nome": "Sevire",
+              "id": 11322,
+              "agente": "Omen",
+              "stats": {
+                "overall": {
+                  "rating": 0.3,
+                  "acs": 108.0,
+                  "kills": 6,
+                  "deaths": 16,
+                  "assists": 2,
+                  "kd_diff": -10,
+                  "kast": 0.47,
+                  "adr": 67.0,
+                  "hs_percent": 0.43,
+                  "first_kills": 0,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -2
+                },
+                "attack": {
+                  "rating": 0.11,
+                  "acs": 56.0,
+                  "kills": 1,
+                  "deaths": 5,
+                  "assists": 0,
+                  "kd_diff": -4,
+                  "kast": 0.2,
+                  "adr": 32.0,
+                  "hs_percent": 1.0,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 0.37,
+                  "acs": 130.0,
+                  "kills": 5,
+                  "deaths": 11,
+                  "assists": 2,
+                  "kd_diff": -6,
+                  "kast": 0.58,
+                  "adr": 82.0,
+                  "hs_percent": 0.38,
+                  "first_kills": 0,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -2
+                }
+              }
+            }
+          ],
+          "composicao": [
+            "Chamber",
+            "Fade",
+            "Omen",
+            "Raze",
+            "Viper"
           ]
         }
       ]
@@ -19958,6 +22648,544 @@
             "Sage",
             "Sova"
           ]
+        },
+        {
+          "serie_id": 795393,
+          "game_id": 299246,
+          "mapa": "Lotus",
+          "adversario": "Mandatory",
+          "adversario_id": 7967,
+          "data": "2026-11-28",
+          "placar": [
+            3,
+            13
+          ],
+          "vitoria": false,
+          "rounds_ataque": 3,
+          "rounds_defesa": 0,
+          "jogadores": [
+            {
+              "nome": "izana",
+              "id": 36389,
+              "agente": "Chamber",
+              "stats": {
+                "overall": {
+                  "rating": 0.72,
+                  "acs": 154.0,
+                  "kills": 8,
+                  "deaths": 14,
+                  "assists": 3,
+                  "kd_diff": -6,
+                  "kast": 0.5,
+                  "adr": 96.0,
+                  "hs_percent": 0.16,
+                  "first_kills": 2,
+                  "first_deaths": 2,
+                  "fk_fd_diff": 0
+                },
+                "attack": {
+                  "rating": 1.01,
+                  "acs": 194.0,
+                  "kills": 8,
+                  "deaths": 10,
+                  "assists": 2,
+                  "kd_diff": -2,
+                  "kast": 0.58,
+                  "adr": 116.0,
+                  "hs_percent": 0.19,
+                  "first_kills": 2,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 1
+                },
+                "defend": {
+                  "rating": 0.02,
+                  "acs": 36.0,
+                  "kills": 0,
+                  "deaths": 4,
+                  "assists": 1,
+                  "kd_diff": -4,
+                  "kast": 0.25,
+                  "adr": 36.0,
+                  "hs_percent": 0.0,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                }
+              }
+            },
+            {
+              "nome": "soren",
+              "id": 7173,
+              "agente": "Viper",
+              "stats": {
+                "overall": {
+                  "rating": 0.67,
+                  "acs": 156.0,
+                  "kills": 8,
+                  "deaths": 15,
+                  "assists": 5,
+                  "kd_diff": -7,
+                  "kast": 0.44,
+                  "adr": 107.0,
+                  "hs_percent": 0.63,
+                  "first_kills": 0,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -2
+                },
+                "attack": {
+                  "rating": 0.72,
+                  "acs": 156.0,
+                  "kills": 6,
+                  "deaths": 11,
+                  "assists": 5,
+                  "kd_diff": -5,
+                  "kast": 0.42,
+                  "adr": 105.0,
+                  "hs_percent": 0.58,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                },
+                "defend": {
+                  "rating": 0.53,
+                  "acs": 159.0,
+                  "kills": 2,
+                  "deaths": 4,
+                  "assists": 0,
+                  "kd_diff": -2,
+                  "kast": 0.5,
+                  "adr": 112.0,
+                  "hs_percent": 0.75,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                }
+              }
+            },
+            {
+              "nome": "nayte",
+              "id": 27061,
+              "agente": "Omen",
+              "stats": {
+                "overall": {
+                  "rating": 0.52,
+                  "acs": 127.0,
+                  "kills": 6,
+                  "deaths": 14,
+                  "assists": 2,
+                  "kd_diff": -8,
+                  "kast": 0.5,
+                  "adr": 84.0,
+                  "hs_percent": 0.35,
+                  "first_kills": 0,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -3
+                },
+                "attack": {
+                  "rating": 0.58,
+                  "acs": 138.0,
+                  "kills": 5,
+                  "deaths": 11,
+                  "assists": 1,
+                  "kd_diff": -6,
+                  "kast": 0.42,
+                  "adr": 90.0,
+                  "hs_percent": 0.3,
+                  "first_kills": 0,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -3
+                },
+                "defend": {
+                  "rating": 0.35,
+                  "acs": 96.0,
+                  "kills": 1,
+                  "deaths": 3,
+                  "assists": 1,
+                  "kd_diff": -2,
+                  "kast": 0.75,
+                  "adr": 65.0,
+                  "hs_percent": 0.67,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                }
+              }
+            },
+            {
+              "nome": "askoo",
+              "id": 7176,
+              "agente": "Fade",
+              "stats": {
+                "overall": {
+                  "rating": 0.4,
+                  "acs": 125.0,
+                  "kills": 7,
+                  "deaths": 14,
+                  "assists": 0,
+                  "kd_diff": -7,
+                  "kast": 0.44,
+                  "adr": 75.0,
+                  "hs_percent": 0.32,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                },
+                "attack": {
+                  "rating": 0.51,
+                  "acs": 140.0,
+                  "kills": 6,
+                  "deaths": 10,
+                  "assists": 0,
+                  "kd_diff": -4,
+                  "kast": 0.5,
+                  "adr": 83.0,
+                  "hs_percent": 0.33,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                },
+                "defend": {
+                  "rating": 0.06,
+                  "acs": 83.0,
+                  "kills": 1,
+                  "deaths": 4,
+                  "assists": 0,
+                  "kd_diff": -3,
+                  "kast": 0.25,
+                  "adr": 51.0,
+                  "hs_percent": 0.25,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                }
+              }
+            },
+            {
+              "nome": "lux9",
+              "id": 14612,
+              "agente": "Raze",
+              "stats": {
+                "overall": {
+                  "rating": 0.32,
+                  "acs": 111.0,
+                  "kills": 7,
+                  "deaths": 16,
+                  "assists": 0,
+                  "kd_diff": -9,
+                  "kast": 0.56,
+                  "adr": 71.0,
+                  "hs_percent": 0.5,
+                  "first_kills": 1,
+                  "first_deaths": 5,
+                  "fk_fd_diff": -4
+                },
+                "attack": {
+                  "rating": 0.15,
+                  "acs": 94.0,
+                  "kills": 4,
+                  "deaths": 12,
+                  "assists": 0,
+                  "kd_diff": -8,
+                  "kast": 0.5,
+                  "adr": 64.0,
+                  "hs_percent": 0.36,
+                  "first_kills": 0,
+                  "first_deaths": 4,
+                  "fk_fd_diff": -4
+                },
+                "defend": {
+                  "rating": 0.82,
+                  "acs": 165.0,
+                  "kills": 3,
+                  "deaths": 4,
+                  "assists": 0,
+                  "kd_diff": -1,
+                  "kast": 0.75,
+                  "adr": 92.0,
+                  "hs_percent": 0.8,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                }
+              }
+            }
+          ],
+          "composicao": [
+            "Chamber",
+            "Fade",
+            "Omen",
+            "Raze",
+            "Viper"
+          ]
+        },
+        {
+          "serie_id": 795393,
+          "game_id": 299247,
+          "mapa": "Abyss",
+          "adversario": "Mandatory",
+          "adversario_id": 7967,
+          "data": "2026-11-28",
+          "placar": [
+            11,
+            13
+          ],
+          "vitoria": false,
+          "rounds_ataque": 5,
+          "rounds_defesa": 6,
+          "jogadores": [
+            {
+              "nome": "nayte",
+              "id": 27061,
+              "agente": "Harbor",
+              "stats": {
+                "overall": {
+                  "rating": 1.17,
+                  "acs": 165.0,
+                  "kills": 17,
+                  "deaths": 14,
+                  "assists": 9,
+                  "kd_diff": 3,
+                  "kast": 0.71,
+                  "adr": 119.0,
+                  "hs_percent": 0.38,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                },
+                "attack": {
+                  "rating": 1.33,
+                  "acs": 143.0,
+                  "kills": 7,
+                  "deaths": 5,
+                  "assists": 3,
+                  "kd_diff": 2,
+                  "kast": 0.67,
+                  "adr": 106.0,
+                  "hs_percent": 0.38,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 1.0,
+                  "acs": 188.0,
+                  "kills": 10,
+                  "deaths": 9,
+                  "assists": 6,
+                  "kd_diff": 1,
+                  "kast": 0.75,
+                  "adr": 132.0,
+                  "hs_percent": 0.38,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "izana",
+              "id": 36389,
+              "agente": "Cypher",
+              "stats": {
+                "overall": {
+                  "rating": 1.05,
+                  "acs": 260.0,
+                  "kills": 20,
+                  "deaths": 21,
+                  "assists": 7,
+                  "kd_diff": -1,
+                  "kast": 0.71,
+                  "adr": 169.0,
+                  "hs_percent": 0.3,
+                  "first_kills": 4,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 4
+                },
+                "attack": {
+                  "rating": 0.94,
+                  "acs": 210.0,
+                  "kills": 8,
+                  "deaths": 10,
+                  "assists": 4,
+                  "kd_diff": -2,
+                  "kast": 0.67,
+                  "adr": 133.0,
+                  "hs_percent": 0.22,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                },
+                "defend": {
+                  "rating": 1.16,
+                  "acs": 311.0,
+                  "kills": 12,
+                  "deaths": 11,
+                  "assists": 3,
+                  "kd_diff": 1,
+                  "kast": 0.75,
+                  "adr": 205.0,
+                  "hs_percent": 0.36,
+                  "first_kills": 3,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 3
+                }
+              }
+            },
+            {
+              "nome": "askoo",
+              "id": 7176,
+              "agente": "Sova",
+              "stats": {
+                "overall": {
+                  "rating": 0.69,
+                  "acs": 129.0,
+                  "kills": 10,
+                  "deaths": 17,
+                  "assists": 7,
+                  "kd_diff": -7,
+                  "kast": 0.71,
+                  "adr": 90.0,
+                  "hs_percent": 0.28,
+                  "first_kills": 3,
+                  "first_deaths": 5,
+                  "fk_fd_diff": -2
+                },
+                "attack": {
+                  "rating": 0.54,
+                  "acs": 97.0,
+                  "kills": 4,
+                  "deaths": 9,
+                  "assists": 2,
+                  "kd_diff": -5,
+                  "kast": 0.67,
+                  "adr": 70.0,
+                  "hs_percent": 0.33,
+                  "first_kills": 1,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -2
+                },
+                "defend": {
+                  "rating": 0.84,
+                  "acs": 161.0,
+                  "kills": 6,
+                  "deaths": 8,
+                  "assists": 5,
+                  "kd_diff": -2,
+                  "kast": 0.75,
+                  "adr": 110.0,
+                  "hs_percent": 0.25,
+                  "first_kills": 2,
+                  "first_deaths": 2,
+                  "fk_fd_diff": 0
+                }
+              }
+            },
+            {
+              "nome": "lux9",
+              "id": 14612,
+              "agente": "Waylay",
+              "stats": {
+                "overall": {
+                  "rating": 0.46,
+                  "acs": 98.0,
+                  "kills": 9,
+                  "deaths": 17,
+                  "assists": 2,
+                  "kd_diff": -8,
+                  "kast": 0.58,
+                  "adr": 68.0,
+                  "hs_percent": 0.23,
+                  "first_kills": 0,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -2
+                },
+                "attack": {
+                  "rating": 0.54,
+                  "acs": 139.0,
+                  "kills": 5,
+                  "deaths": 9,
+                  "assists": 2,
+                  "kd_diff": -4,
+                  "kast": 0.58,
+                  "adr": 91.0,
+                  "hs_percent": 0.14,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                },
+                "defend": {
+                  "rating": 0.38,
+                  "acs": 59.0,
+                  "kills": 4,
+                  "deaths": 8,
+                  "assists": 0,
+                  "kd_diff": -4,
+                  "kast": 0.58,
+                  "adr": 45.0,
+                  "hs_percent": 0.6,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                }
+              }
+            },
+            {
+              "nome": "soren",
+              "id": 7173,
+              "agente": "Hush",
+              "stats": {
+                "overall": {
+                  "rating": 0.44,
+                  "acs": 108.0,
+                  "kills": 9,
+                  "deaths": 18,
+                  "assists": 6,
+                  "kd_diff": -9,
+                  "kast": 0.54,
+                  "adr": 71.0,
+                  "hs_percent": 0.25,
+                  "first_kills": 2,
+                  "first_deaths": 5,
+                  "fk_fd_diff": -3
+                },
+                "attack": {
+                  "rating": 0.45,
+                  "acs": 116.0,
+                  "kills": 5,
+                  "deaths": 10,
+                  "assists": 3,
+                  "kd_diff": -5,
+                  "kast": 0.5,
+                  "adr": 75.0,
+                  "hs_percent": 0.56,
+                  "first_kills": 2,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -1
+                },
+                "defend": {
+                  "rating": 0.43,
+                  "acs": 101.0,
+                  "kills": 4,
+                  "deaths": 8,
+                  "assists": 3,
+                  "kd_diff": -4,
+                  "kast": 0.58,
+                  "adr": 66.0,
+                  "hs_percent": 0.07,
+                  "first_kills": 0,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -2
+                }
+              }
+            }
+          ],
+          "composicao": [
+            "Cypher",
+            "Harbor",
+            "Hush",
+            "Sova",
+            "Waylay"
+          ]
         }
       ]
     },
@@ -21846,6 +25074,544 @@
             "Kayo",
             "Neon",
             "Omen"
+          ]
+        },
+        {
+          "serie_id": 795393,
+          "game_id": 299246,
+          "mapa": "Lotus",
+          "adversario": "La Masia",
+          "adversario_id": 18025,
+          "data": "2026-11-28",
+          "placar": [
+            13,
+            3
+          ],
+          "vitoria": true,
+          "rounds_ataque": 4,
+          "rounds_defesa": 9,
+          "jogadores": [
+            {
+              "nome": "MiniBoo",
+              "id": 18350,
+              "agente": "Raze",
+              "stats": {
+                "overall": {
+                  "rating": 1.95,
+                  "acs": 334.0,
+                  "kills": 20,
+                  "deaths": 5,
+                  "assists": 4,
+                  "kd_diff": 15,
+                  "kast": 0.94,
+                  "adr": 211.0,
+                  "hs_percent": 0.28,
+                  "first_kills": 4,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 3
+                },
+                "attack": {
+                  "rating": 2.15,
+                  "acs": 220.0,
+                  "kills": 4,
+                  "deaths": 0,
+                  "assists": 0,
+                  "kd_diff": 4,
+                  "kast": 1.0,
+                  "adr": 125.0,
+                  "hs_percent": 0.25,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 1.88,
+                  "acs": 373.0,
+                  "kills": 16,
+                  "deaths": 5,
+                  "assists": 4,
+                  "kd_diff": 11,
+                  "kast": 0.92,
+                  "adr": 239.0,
+                  "hs_percent": 0.29,
+                  "first_kills": 4,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 3
+                }
+              }
+            },
+            {
+              "nome": "runneR",
+              "id": 21610,
+              "agente": "Viper",
+              "stats": {
+                "overall": {
+                  "rating": 1.36,
+                  "acs": 191.0,
+                  "kills": 11,
+                  "deaths": 6,
+                  "assists": 10,
+                  "kd_diff": 5,
+                  "kast": 0.88,
+                  "adr": 129.0,
+                  "hs_percent": 0.27,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                },
+                "attack": {
+                  "rating": 1.18,
+                  "acs": 165.0,
+                  "kills": 2,
+                  "deaths": 2,
+                  "assists": 2,
+                  "kd_diff": 0,
+                  "kast": 1.0,
+                  "adr": 113.0,
+                  "hs_percent": 0.33,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                },
+                "defend": {
+                  "rating": 1.41,
+                  "acs": 201.0,
+                  "kills": 9,
+                  "deaths": 4,
+                  "assists": 8,
+                  "kd_diff": 5,
+                  "kast": 0.83,
+                  "adr": 135.0,
+                  "hs_percent": 0.25,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                }
+              }
+            },
+            {
+              "nome": "Veqaj",
+              "id": 12928,
+              "agente": "Chamber",
+              "stats": {
+                "overall": {
+                  "rating": 1.33,
+                  "acs": 268.0,
+                  "kills": 17,
+                  "deaths": 10,
+                  "assists": 1,
+                  "kd_diff": 7,
+                  "kast": 0.81,
+                  "adr": 174.0,
+                  "hs_percent": 0.17,
+                  "first_kills": 5,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 4
+                },
+                "attack": {
+                  "rating": 1.26,
+                  "acs": 345.0,
+                  "kills": 5,
+                  "deaths": 3,
+                  "assists": 1,
+                  "kd_diff": 2,
+                  "kast": 0.75,
+                  "adr": 204.0,
+                  "hs_percent": 0.17,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 1.35,
+                  "acs": 243.0,
+                  "kills": 12,
+                  "deaths": 7,
+                  "assists": 0,
+                  "kd_diff": 5,
+                  "kast": 0.83,
+                  "adr": 164.0,
+                  "hs_percent": 0.17,
+                  "first_kills": 4,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 4
+                }
+              }
+            },
+            {
+              "nome": "starxo",
+              "id": 565,
+              "agente": "Fade",
+              "stats": {
+                "overall": {
+                  "rating": 1.31,
+                  "acs": 246.0,
+                  "kills": 15,
+                  "deaths": 8,
+                  "assists": 4,
+                  "kd_diff": 7,
+                  "kast": 0.88,
+                  "adr": 145.0,
+                  "hs_percent": 0.26,
+                  "first_kills": 2,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 1
+                },
+                "attack": {
+                  "rating": 1.61,
+                  "acs": 279.0,
+                  "kills": 5,
+                  "deaths": 1,
+                  "assists": 0,
+                  "kd_diff": 4,
+                  "kast": 1.0,
+                  "adr": 140.0,
+                  "hs_percent": 0.16,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 1.21,
+                  "acs": 236.0,
+                  "kills": 10,
+                  "deaths": 7,
+                  "assists": 4,
+                  "kd_diff": 3,
+                  "kast": 0.83,
+                  "adr": 147.0,
+                  "hs_percent": 0.33,
+                  "first_kills": 2,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "Kicks",
+              "id": 11134,
+              "agente": "Omen",
+              "stats": {
+                "overall": {
+                  "rating": 1.2,
+                  "acs": 183.0,
+                  "kills": 10,
+                  "deaths": 7,
+                  "assists": 12,
+                  "kd_diff": 3,
+                  "kast": 0.94,
+                  "adr": 123.0,
+                  "hs_percent": 0.24,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "attack": {
+                  "rating": 1.58,
+                  "acs": 193.0,
+                  "kills": 3,
+                  "deaths": 1,
+                  "assists": 2,
+                  "kd_diff": 2,
+                  "kast": 1.0,
+                  "adr": 126.0,
+                  "hs_percent": 0.43,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 1.07,
+                  "acs": 181.0,
+                  "kills": 7,
+                  "deaths": 6,
+                  "assists": 10,
+                  "kd_diff": 1,
+                  "kast": 0.92,
+                  "adr": 122.0,
+                  "hs_percent": 0.19,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                }
+              }
+            }
+          ],
+          "composicao": [
+            "Chamber",
+            "Fade",
+            "Omen",
+            "Raze",
+            "Viper"
+          ]
+        },
+        {
+          "serie_id": 795393,
+          "game_id": 299247,
+          "mapa": "Abyss",
+          "adversario": "La Masia",
+          "adversario_id": 18025,
+          "data": "2026-11-28",
+          "placar": [
+            13,
+            11
+          ],
+          "vitoria": true,
+          "rounds_ataque": 6,
+          "rounds_defesa": 7,
+          "jogadores": [
+            {
+              "nome": "MiniBoo",
+              "id": 18350,
+              "agente": "Yoru",
+              "stats": {
+                "overall": {
+                  "rating": 1.4,
+                  "acs": 261.0,
+                  "kills": 22,
+                  "deaths": 14,
+                  "assists": 4,
+                  "kd_diff": 8,
+                  "kast": 0.75,
+                  "adr": 160.0,
+                  "hs_percent": 0.33,
+                  "first_kills": 4,
+                  "first_deaths": 4,
+                  "fk_fd_diff": 0
+                },
+                "attack": {
+                  "rating": 1.37,
+                  "acs": 254.0,
+                  "kills": 10,
+                  "deaths": 8,
+                  "assists": 3,
+                  "kd_diff": 2,
+                  "kast": 0.75,
+                  "adr": 156.0,
+                  "hs_percent": 0.36,
+                  "first_kills": 2,
+                  "first_deaths": 2,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 1.44,
+                  "acs": 269.0,
+                  "kills": 12,
+                  "deaths": 6,
+                  "assists": 1,
+                  "kd_diff": 6,
+                  "kast": 0.75,
+                  "adr": 163.0,
+                  "hs_percent": 0.29,
+                  "first_kills": 2,
+                  "first_deaths": 2,
+                  "fk_fd_diff": 0
+                }
+              }
+            },
+            {
+              "nome": "Kicks",
+              "id": 11134,
+              "agente": "Harbor",
+              "stats": {
+                "overall": {
+                  "rating": 1.31,
+                  "acs": 224.0,
+                  "kills": 19,
+                  "deaths": 13,
+                  "assists": 9,
+                  "kd_diff": 6,
+                  "kast": 0.71,
+                  "adr": 143.0,
+                  "hs_percent": 0.24,
+                  "first_kills": 3,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 3
+                },
+                "attack": {
+                  "rating": 1.1,
+                  "acs": 190.0,
+                  "kills": 9,
+                  "deaths": 7,
+                  "assists": 1,
+                  "kd_diff": 2,
+                  "kast": 0.58,
+                  "adr": 126.0,
+                  "hs_percent": 0.42,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 1.52,
+                  "acs": 259.0,
+                  "kills": 10,
+                  "deaths": 6,
+                  "assists": 8,
+                  "kd_diff": 4,
+                  "kast": 0.83,
+                  "adr": 161.0,
+                  "hs_percent": 0.15,
+                  "first_kills": 3,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 3
+                }
+              }
+            },
+            {
+              "nome": "runneR",
+              "id": 21610,
+              "agente": "Astra",
+              "stats": {
+                "overall": {
+                  "rating": 1.26,
+                  "acs": 183.0,
+                  "kills": 16,
+                  "deaths": 14,
+                  "assists": 16,
+                  "kd_diff": 2,
+                  "kast": 0.79,
+                  "adr": 119.0,
+                  "hs_percent": 0.41,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                },
+                "attack": {
+                  "rating": 1.62,
+                  "acs": 216.0,
+                  "kills": 10,
+                  "deaths": 5,
+                  "assists": 8,
+                  "kd_diff": 5,
+                  "kast": 0.75,
+                  "adr": 142.0,
+                  "hs_percent": 0.75,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                },
+                "defend": {
+                  "rating": 0.91,
+                  "acs": 151.0,
+                  "kills": 6,
+                  "deaths": 9,
+                  "assists": 8,
+                  "kd_diff": -3,
+                  "kast": 0.83,
+                  "adr": 96.0,
+                  "hs_percent": 0.2,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "starxo",
+              "id": 565,
+              "agente": "Sova",
+              "stats": {
+                "overall": {
+                  "rating": 0.92,
+                  "acs": 170.0,
+                  "kills": 13,
+                  "deaths": 15,
+                  "assists": 5,
+                  "kd_diff": -2,
+                  "kast": 0.63,
+                  "adr": 124.0,
+                  "hs_percent": 0.36,
+                  "first_kills": 0,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -3
+                },
+                "attack": {
+                  "rating": 0.87,
+                  "acs": 126.0,
+                  "kills": 4,
+                  "deaths": 7,
+                  "assists": 4,
+                  "kd_diff": -3,
+                  "kast": 0.75,
+                  "adr": 93.0,
+                  "hs_percent": 0.29,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                },
+                "defend": {
+                  "rating": 0.97,
+                  "acs": 215.0,
+                  "kills": 9,
+                  "deaths": 8,
+                  "assists": 1,
+                  "kd_diff": 1,
+                  "kast": 0.5,
+                  "adr": 155.0,
+                  "hs_percent": 0.42,
+                  "first_kills": 0,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -2
+                }
+              }
+            },
+            {
+              "nome": "Veqaj",
+              "id": 12928,
+              "agente": "Waylay",
+              "stats": {
+                "overall": {
+                  "rating": 0.81,
+                  "acs": 142.0,
+                  "kills": 12,
+                  "deaths": 15,
+                  "assists": 6,
+                  "kd_diff": -3,
+                  "kast": 0.71,
+                  "adr": 101.0,
+                  "hs_percent": 0.26,
+                  "first_kills": 3,
+                  "first_deaths": 3,
+                  "fk_fd_diff": 0
+                },
+                "attack": {
+                  "rating": 0.77,
+                  "acs": 156.0,
+                  "kills": 6,
+                  "deaths": 9,
+                  "assists": 2,
+                  "kd_diff": -3,
+                  "kast": 0.58,
+                  "adr": 104.0,
+                  "hs_percent": 0.28,
+                  "first_kills": 2,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -1
+                },
+                "defend": {
+                  "rating": 0.85,
+                  "acs": 129.0,
+                  "kills": 6,
+                  "deaths": 6,
+                  "assists": 4,
+                  "kd_diff": 0,
+                  "kast": 0.83,
+                  "adr": 99.0,
+                  "hs_percent": 0.24,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                }
+              }
+            }
+          ],
+          "composicao": [
+            "Astra",
+            "Harbor",
+            "Sova",
+            "Waylay",
+            "Yoru"
           ]
         }
       ]
@@ -24004,6 +27770,813 @@
             "Omen",
             "Phoenix",
             "Vyse"
+          ]
+        },
+        {
+          "serie_id": 795391,
+          "game_id": 299240,
+          "mapa": "Abyss",
+          "adversario": "Pixel Lumina",
+          "adversario_id": 17177,
+          "data": "2026-11-28",
+          "placar": [
+            3,
+            13
+          ],
+          "vitoria": false,
+          "rounds_ataque": 3,
+          "rounds_defesa": 0,
+          "jogadores": [
+            {
+              "nome": "innersavage",
+              "id": 58631,
+              "agente": "Waylay",
+              "stats": {
+                "overall": {
+                  "rating": 1.13,
+                  "acs": 275.0,
+                  "kills": 16,
+                  "deaths": 13,
+                  "assists": 2,
+                  "kd_diff": 3,
+                  "kast": 0.63,
+                  "adr": 175.0,
+                  "hs_percent": 0.36,
+                  "first_kills": 1,
+                  "first_deaths": 4,
+                  "fk_fd_diff": -3
+                },
+                "attack": {
+                  "rating": 1.16,
+                  "acs": 305.0,
+                  "kills": 13,
+                  "deaths": 10,
+                  "assists": 2,
+                  "kd_diff": 3,
+                  "kast": 0.67,
+                  "adr": 188.0,
+                  "hs_percent": 0.34,
+                  "first_kills": 1,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -2
+                },
+                "defend": {
+                  "rating": 1.02,
+                  "acs": 186.0,
+                  "kills": 3,
+                  "deaths": 3,
+                  "assists": 0,
+                  "kd_diff": 0,
+                  "kast": 0.5,
+                  "adr": 139.0,
+                  "hs_percent": 0.43,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                }
+              }
+            },
+            {
+              "nome": "reblyik",
+              "id": 58522,
+              "agente": "Veto",
+              "stats": {
+                "overall": {
+                  "rating": 0.98,
+                  "acs": 215.0,
+                  "kills": 12,
+                  "deaths": 13,
+                  "assists": 4,
+                  "kd_diff": -1,
+                  "kast": 0.69,
+                  "adr": 140.0,
+                  "hs_percent": 0.41,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "attack": {
+                  "rating": 0.93,
+                  "acs": 181.0,
+                  "kills": 8,
+                  "deaths": 9,
+                  "assists": 3,
+                  "kd_diff": -1,
+                  "kast": 0.67,
+                  "adr": 116.0,
+                  "hs_percent": 0.3,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 1.12,
+                  "acs": 318.0,
+                  "kills": 4,
+                  "deaths": 4,
+                  "assists": 1,
+                  "kd_diff": 0,
+                  "kast": 0.75,
+                  "adr": 212.0,
+                  "hs_percent": 0.71,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                }
+              }
+            },
+            {
+              "nome": "Indra",
+              "id": 4207,
+              "agente": "Sova",
+              "stats": {
+                "overall": {
+                  "rating": 0.66,
+                  "acs": 139.0,
+                  "kills": 8,
+                  "deaths": 13,
+                  "assists": 1,
+                  "kd_diff": -5,
+                  "kast": 0.56,
+                  "adr": 88.0,
+                  "hs_percent": 0.29,
+                  "first_kills": 2,
+                  "first_deaths": 2,
+                  "fk_fd_diff": 0
+                },
+                "attack": {
+                  "rating": 0.94,
+                  "acs": 182.0,
+                  "kills": 8,
+                  "deaths": 9,
+                  "assists": 1,
+                  "kd_diff": -1,
+                  "kast": 0.75,
+                  "adr": 113.0,
+                  "hs_percent": 0.31,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                },
+                "defend": {
+                  "rating": 0.02,
+                  "acs": 13.0,
+                  "kills": 0,
+                  "deaths": 4,
+                  "assists": 0,
+                  "kd_diff": -4,
+                  "kast": null,
+                  "adr": 13.0,
+                  "hs_percent": 0.0,
+                  "first_kills": 0,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -2
+                }
+              }
+            },
+            {
+              "nome": "kospa1n",
+              "id": 57920,
+              "agente": "Yoru",
+              "stats": {
+                "overall": {
+                  "rating": 0.61,
+                  "acs": 131.0,
+                  "kills": 8,
+                  "deaths": 13,
+                  "assists": 1,
+                  "kd_diff": -5,
+                  "kast": 0.5,
+                  "adr": 82.0,
+                  "hs_percent": 0.64,
+                  "first_kills": 0,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -3
+                },
+                "attack": {
+                  "rating": 0.73,
+                  "acs": 138.0,
+                  "kills": 6,
+                  "deaths": 9,
+                  "assists": 1,
+                  "kd_diff": -3,
+                  "kast": 0.5,
+                  "adr": 88.0,
+                  "hs_percent": 0.67,
+                  "first_kills": 0,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -2
+                },
+                "defend": {
+                  "rating": 0.24,
+                  "acs": 111.0,
+                  "kills": 2,
+                  "deaths": 4,
+                  "assists": 0,
+                  "kd_diff": -2,
+                  "kast": 0.5,
+                  "adr": 63.0,
+                  "hs_percent": 0.6,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                }
+              }
+            },
+            {
+              "nome": "Bishepss",
+              "id": 31059,
+              "agente": "Astra",
+              "stats": {
+                "overall": {
+                  "rating": 0.28,
+                  "acs": 90.0,
+                  "kills": 4,
+                  "deaths": 14,
+                  "assists": 4,
+                  "kd_diff": -10,
+                  "kast": 0.56,
+                  "adr": 52.0,
+                  "hs_percent": 0.15,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "attack": {
+                  "rating": 0.32,
+                  "acs": 104.0,
+                  "kills": 4,
+                  "deaths": 10,
+                  "assists": 1,
+                  "kd_diff": -6,
+                  "kast": 0.58,
+                  "adr": 55.0,
+                  "hs_percent": 0.12,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 0.14,
+                  "acs": 50.0,
+                  "kills": 0,
+                  "deaths": 4,
+                  "assists": 3,
+                  "kd_diff": -4,
+                  "kast": 0.5,
+                  "adr": 44.0,
+                  "hs_percent": 0.33,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                }
+              }
+            }
+          ],
+          "composicao": [
+            "Astra",
+            "Sova",
+            "Veto",
+            "Waylay",
+            "Yoru"
+          ]
+        },
+        {
+          "serie_id": 795391,
+          "game_id": 299241,
+          "mapa": "Lotus",
+          "adversario": "Pixel Lumina",
+          "adversario_id": 17177,
+          "data": "2026-11-28",
+          "placar": [
+            13,
+            4
+          ],
+          "vitoria": true,
+          "rounds_ataque": 9,
+          "rounds_defesa": 4,
+          "jogadores": [
+            {
+              "nome": "Bishepss",
+              "id": 31059,
+              "agente": "Omen",
+              "stats": {
+                "overall": {
+                  "rating": 1.48,
+                  "acs": 269.0,
+                  "kills": 20,
+                  "deaths": 8,
+                  "assists": 3,
+                  "kd_diff": 12,
+                  "kast": 0.76,
+                  "adr": 175.0,
+                  "hs_percent": 0.3,
+                  "first_kills": 1,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -1
+                },
+                "attack": {
+                  "rating": 1.68,
+                  "acs": 309.0,
+                  "kills": 16,
+                  "deaths": 6,
+                  "assists": 3,
+                  "kd_diff": 10,
+                  "kast": 0.83,
+                  "adr": 196.0,
+                  "hs_percent": 0.26,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 1.01,
+                  "acs": 175.0,
+                  "kills": 4,
+                  "deaths": 2,
+                  "assists": 0,
+                  "kd_diff": 2,
+                  "kast": 0.6,
+                  "adr": 126.0,
+                  "hs_percent": 0.57,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                }
+              }
+            },
+            {
+              "nome": "kospa1n",
+              "id": 57920,
+              "agente": "Phoenix",
+              "stats": {
+                "overall": {
+                  "rating": 1.41,
+                  "acs": 249.0,
+                  "kills": 16,
+                  "deaths": 9,
+                  "assists": 10,
+                  "kd_diff": 7,
+                  "kast": 0.88,
+                  "adr": 157.0,
+                  "hs_percent": 0.31,
+                  "first_kills": 3,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 3
+                },
+                "attack": {
+                  "rating": 1.51,
+                  "acs": 294.0,
+                  "kills": 13,
+                  "deaths": 7,
+                  "assists": 7,
+                  "kd_diff": 6,
+                  "kast": 0.83,
+                  "adr": 178.0,
+                  "hs_percent": 0.26,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                },
+                "defend": {
+                  "rating": 1.17,
+                  "acs": 143.0,
+                  "kills": 3,
+                  "deaths": 2,
+                  "assists": 3,
+                  "kd_diff": 1,
+                  "kast": 1.0,
+                  "adr": 107.0,
+                  "hs_percent": 0.6,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "innersavage",
+              "id": 58631,
+              "agente": "Neon",
+              "stats": {
+                "overall": {
+                  "rating": 1.26,
+                  "acs": 196.0,
+                  "kills": 13,
+                  "deaths": 8,
+                  "assists": 5,
+                  "kd_diff": 5,
+                  "kast": 0.88,
+                  "adr": 140.0,
+                  "hs_percent": 0.17,
+                  "first_kills": 1,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -2
+                },
+                "attack": {
+                  "rating": 1.2,
+                  "acs": 199.0,
+                  "kills": 10,
+                  "deaths": 6,
+                  "assists": 2,
+                  "kd_diff": 4,
+                  "kast": 0.83,
+                  "adr": 133.0,
+                  "hs_percent": 0.24,
+                  "first_kills": 1,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -1
+                },
+                "defend": {
+                  "rating": 1.42,
+                  "acs": 191.0,
+                  "kills": 3,
+                  "deaths": 2,
+                  "assists": 3,
+                  "kd_diff": 1,
+                  "kast": 1.0,
+                  "adr": 158.0,
+                  "hs_percent": 0.07,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                }
+              }
+            },
+            {
+              "nome": "reblyik",
+              "id": 58522,
+              "agente": "Vyse",
+              "stats": {
+                "overall": {
+                  "rating": 1.25,
+                  "acs": 253.0,
+                  "kills": 16,
+                  "deaths": 9,
+                  "assists": 4,
+                  "kd_diff": 7,
+                  "kast": 0.65,
+                  "adr": 147.0,
+                  "hs_percent": 0.44,
+                  "first_kills": 2,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 1
+                },
+                "attack": {
+                  "rating": 0.83,
+                  "acs": 188.0,
+                  "kills": 8,
+                  "deaths": 8,
+                  "assists": 3,
+                  "kd_diff": 0,
+                  "kast": 0.58,
+                  "adr": 117.0,
+                  "hs_percent": 0.41,
+                  "first_kills": 2,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 1
+                },
+                "defend": {
+                  "rating": 2.26,
+                  "acs": 409.0,
+                  "kills": 8,
+                  "deaths": 1,
+                  "assists": 1,
+                  "kd_diff": 7,
+                  "kast": 0.8,
+                  "adr": 219.0,
+                  "hs_percent": 0.47,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                }
+              }
+            },
+            {
+              "nome": "Indra",
+              "id": 4207,
+              "agente": "Fade",
+              "stats": {
+                "overall": {
+                  "rating": 0.91,
+                  "acs": 156.0,
+                  "kills": 9,
+                  "deaths": 10,
+                  "assists": 8,
+                  "kd_diff": -1,
+                  "kast": 0.82,
+                  "adr": 101.0,
+                  "hs_percent": 0.16,
+                  "first_kills": 2,
+                  "first_deaths": 2,
+                  "fk_fd_diff": 0
+                },
+                "attack": {
+                  "rating": 0.57,
+                  "acs": 120.0,
+                  "kills": 5,
+                  "deaths": 8,
+                  "assists": 4,
+                  "kd_diff": -3,
+                  "kast": 0.75,
+                  "adr": 83.0,
+                  "hs_percent": 0.12,
+                  "first_kills": 0,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -2
+                },
+                "defend": {
+                  "rating": 1.72,
+                  "acs": 246.0,
+                  "kills": 4,
+                  "deaths": 2,
+                  "assists": 4,
+                  "kd_diff": 2,
+                  "kast": 1.0,
+                  "adr": 145.0,
+                  "hs_percent": 0.21,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                }
+              }
+            }
+          ],
+          "composicao": [
+            "Fade",
+            "Neon",
+            "Omen",
+            "Phoenix",
+            "Vyse"
+          ]
+        },
+        {
+          "serie_id": 795391,
+          "game_id": 299242,
+          "mapa": "Sunset",
+          "adversario": "Pixel Lumina",
+          "adversario_id": 17177,
+          "data": "2026-11-28",
+          "placar": [
+            13,
+            9
+          ],
+          "vitoria": true,
+          "rounds_ataque": 5,
+          "rounds_defesa": 8,
+          "jogadores": [
+            {
+              "nome": "kospa1n",
+              "id": 57920,
+              "agente": "Phoenix",
+              "stats": {
+                "overall": {
+                  "rating": 1.6,
+                  "acs": 291.0,
+                  "kills": 25,
+                  "deaths": 12,
+                  "assists": 12,
+                  "kd_diff": 13,
+                  "kast": 0.95,
+                  "adr": 183.0,
+                  "hs_percent": 0.31,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                },
+                "attack": {
+                  "rating": 0.78,
+                  "acs": 207.0,
+                  "kills": 7,
+                  "deaths": 9,
+                  "assists": 7,
+                  "kd_diff": -2,
+                  "kast": 0.9,
+                  "adr": 149.0,
+                  "hs_percent": 0.26,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 2.28,
+                  "acs": 361.0,
+                  "kills": 18,
+                  "deaths": 3,
+                  "assists": 5,
+                  "kd_diff": 15,
+                  "kast": 1.0,
+                  "adr": 211.0,
+                  "hs_percent": 0.34,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                }
+              }
+            },
+            {
+              "nome": "Bishepss",
+              "id": 31059,
+              "agente": "Omen",
+              "stats": {
+                "overall": {
+                  "rating": 1.56,
+                  "acs": 295.0,
+                  "kills": 23,
+                  "deaths": 13,
+                  "assists": 18,
+                  "kd_diff": 10,
+                  "kast": 0.86,
+                  "adr": 167.0,
+                  "hs_percent": 0.33,
+                  "first_kills": 5,
+                  "first_deaths": 3,
+                  "fk_fd_diff": 2
+                },
+                "attack": {
+                  "rating": 2.32,
+                  "acs": 399.0,
+                  "kills": 15,
+                  "deaths": 5,
+                  "assists": 7,
+                  "kd_diff": 10,
+                  "kast": 0.9,
+                  "adr": 210.0,
+                  "hs_percent": 0.46,
+                  "first_kills": 2,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 1
+                },
+                "defend": {
+                  "rating": 0.93,
+                  "acs": 209.0,
+                  "kills": 8,
+                  "deaths": 8,
+                  "assists": 11,
+                  "kd_diff": 0,
+                  "kast": 0.83,
+                  "adr": 130.0,
+                  "hs_percent": 0.21,
+                  "first_kills": 3,
+                  "first_deaths": 2,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "reblyik",
+              "id": 58522,
+              "agente": "Chamber",
+              "stats": {
+                "overall": {
+                  "rating": 1.17,
+                  "acs": 231.0,
+                  "kills": 19,
+                  "deaths": 13,
+                  "assists": 5,
+                  "kd_diff": 6,
+                  "kast": 0.77,
+                  "adr": 164.0,
+                  "hs_percent": 0.28,
+                  "first_kills": 1,
+                  "first_deaths": 4,
+                  "fk_fd_diff": -3
+                },
+                "attack": {
+                  "rating": 0.68,
+                  "acs": 144.0,
+                  "kills": 5,
+                  "deaths": 7,
+                  "assists": 1,
+                  "kd_diff": -2,
+                  "kast": 0.7,
+                  "adr": 104.0,
+                  "hs_percent": 0.5,
+                  "first_kills": 1,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -1
+                },
+                "defend": {
+                  "rating": 1.58,
+                  "acs": 304.0,
+                  "kills": 14,
+                  "deaths": 6,
+                  "assists": 4,
+                  "kd_diff": 8,
+                  "kast": 0.83,
+                  "adr": 214.0,
+                  "hs_percent": 0.22,
+                  "first_kills": 0,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -2
+                }
+              }
+            },
+            {
+              "nome": "Indra",
+              "id": 4207,
+              "agente": "Fade",
+              "stats": {
+                "overall": {
+                  "rating": 1.04,
+                  "acs": 248.0,
+                  "kills": 19,
+                  "deaths": 16,
+                  "assists": 13,
+                  "kd_diff": 3,
+                  "kast": 0.91,
+                  "adr": 164.0,
+                  "hs_percent": 0.23,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                },
+                "attack": {
+                  "rating": 1.14,
+                  "acs": 257.0,
+                  "kills": 9,
+                  "deaths": 7,
+                  "assists": 8,
+                  "kd_diff": 2,
+                  "kast": 0.9,
+                  "adr": 167.0,
+                  "hs_percent": 0.24,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 0.96,
+                  "acs": 242.0,
+                  "kills": 10,
+                  "deaths": 9,
+                  "assists": 5,
+                  "kd_diff": 1,
+                  "kast": 0.92,
+                  "adr": 161.0,
+                  "hs_percent": 0.22,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                }
+              }
+            },
+            {
+              "nome": "innersavage",
+              "id": 58631,
+              "agente": "Neon",
+              "stats": {
+                "overall": {
+                  "rating": 0.37,
+                  "acs": 113.0,
+                  "kills": 8,
+                  "deaths": 18,
+                  "assists": 5,
+                  "kd_diff": -10,
+                  "kast": 0.64,
+                  "adr": 74.0,
+                  "hs_percent": 0.29,
+                  "first_kills": 2,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -1
+                },
+                "attack": {
+                  "rating": 0.37,
+                  "acs": 137.0,
+                  "kills": 5,
+                  "deaths": 10,
+                  "assists": 1,
+                  "kd_diff": -5,
+                  "kast": 0.6,
+                  "adr": 87.0,
+                  "hs_percent": 0.42,
+                  "first_kills": 2,
+                  "first_deaths": 2,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 0.37,
+                  "acs": 94.0,
+                  "kills": 3,
+                  "deaths": 8,
+                  "assists": 4,
+                  "kd_diff": -5,
+                  "kast": 0.67,
+                  "adr": 63.0,
+                  "hs_percent": 0.21,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                }
+              }
+            }
+          ],
+          "composicao": [
+            "Chamber",
+            "Fade",
+            "Neon",
+            "Omen",
+            "Phoenix"
           ]
         }
       ]
@@ -28050,6 +32623,813 @@
             "Neon",
             "Omen",
             "Phoenix",
+            "Sova"
+          ]
+        },
+        {
+          "serie_id": 795391,
+          "game_id": 299240,
+          "mapa": "Abyss",
+          "adversario": "MIR",
+          "adversario_id": 17945,
+          "data": "2026-11-28",
+          "placar": [
+            13,
+            3
+          ],
+          "vitoria": true,
+          "rounds_ataque": 4,
+          "rounds_defesa": 9,
+          "jogadores": [
+            {
+              "nome": "nataNk",
+              "id": 5004,
+              "agente": "Sova",
+              "stats": {
+                "overall": {
+                  "rating": 1.52,
+                  "acs": 270.0,
+                  "kills": 16,
+                  "deaths": 8,
+                  "assists": 5,
+                  "kd_diff": 8,
+                  "kast": 0.81,
+                  "adr": 173.0,
+                  "hs_percent": 0.26,
+                  "first_kills": 1,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -1
+                },
+                "attack": {
+                  "rating": 1.48,
+                  "acs": 128.0,
+                  "kills": 2,
+                  "deaths": 1,
+                  "assists": 4,
+                  "kd_diff": 1,
+                  "kast": 1.0,
+                  "adr": 90.0,
+                  "hs_percent": 0.13,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 1.53,
+                  "acs": 318.0,
+                  "kills": 14,
+                  "deaths": 7,
+                  "assists": 1,
+                  "kd_diff": 7,
+                  "kast": 0.75,
+                  "adr": 201.0,
+                  "hs_percent": 0.31,
+                  "first_kills": 1,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -1
+                }
+              }
+            },
+            {
+              "nome": "Kamisseq",
+              "id": 4519,
+              "agente": "Iso",
+              "stats": {
+                "overall": {
+                  "rating": 1.47,
+                  "acs": 307.0,
+                  "kills": 18,
+                  "deaths": 10,
+                  "assists": 3,
+                  "kd_diff": 8,
+                  "kast": 0.81,
+                  "adr": 214.0,
+                  "hs_percent": 0.33,
+                  "first_kills": 3,
+                  "first_deaths": 2,
+                  "fk_fd_diff": 1
+                },
+                "attack": {
+                  "rating": 2.6,
+                  "acs": 432.0,
+                  "kills": 7,
+                  "deaths": 1,
+                  "assists": 1,
+                  "kd_diff": 6,
+                  "kast": 1.0,
+                  "adr": 322.0,
+                  "hs_percent": 0.4,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                },
+                "defend": {
+                  "rating": 1.09,
+                  "acs": 266.0,
+                  "kills": 11,
+                  "deaths": 9,
+                  "assists": 2,
+                  "kd_diff": 2,
+                  "kast": 0.75,
+                  "adr": 178.0,
+                  "hs_percent": 0.31,
+                  "first_kills": 2,
+                  "first_deaths": 2,
+                  "fk_fd_diff": 0
+                }
+              }
+            },
+            {
+              "nome": "Chadi",
+              "id": 6925,
+              "agente": "Jett",
+              "stats": {
+                "overall": {
+                  "rating": 1.09,
+                  "acs": 211.0,
+                  "kills": 12,
+                  "deaths": 12,
+                  "assists": 2,
+                  "kd_diff": 0,
+                  "kast": 0.75,
+                  "adr": 152.0,
+                  "hs_percent": 0.31,
+                  "first_kills": 3,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 3
+                },
+                "attack": {
+                  "rating": 2.03,
+                  "acs": 368.0,
+                  "kills": 6,
+                  "deaths": 3,
+                  "assists": 1,
+                  "kd_diff": 3,
+                  "kast": 1.0,
+                  "adr": 294.0,
+                  "hs_percent": 0.44,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                },
+                "defend": {
+                  "rating": 0.78,
+                  "acs": 160.0,
+                  "kills": 6,
+                  "deaths": 9,
+                  "assists": 1,
+                  "kd_diff": -3,
+                  "kast": 0.67,
+                  "adr": 105.0,
+                  "hs_percent": 0.25,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "Saiz",
+              "id": 7220,
+              "agente": "Cypher",
+              "stats": {
+                "overall": {
+                  "rating": 1.04,
+                  "acs": 170.0,
+                  "kills": 12,
+                  "deaths": 10,
+                  "assists": 2,
+                  "kd_diff": 2,
+                  "kast": 0.81,
+                  "adr": 114.0,
+                  "hs_percent": 0.55,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                },
+                "attack": {
+                  "rating": 0.6,
+                  "acs": 151.0,
+                  "kills": 2,
+                  "deaths": 3,
+                  "assists": 1,
+                  "kd_diff": -1,
+                  "kast": 0.75,
+                  "adr": 101.0,
+                  "hs_percent": 0.8,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                },
+                "defend": {
+                  "rating": 1.18,
+                  "acs": 177.0,
+                  "kills": 10,
+                  "deaths": 7,
+                  "assists": 1,
+                  "kd_diff": 3,
+                  "kast": 0.83,
+                  "adr": 119.0,
+                  "hs_percent": 0.47,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "MOLSI",
+              "id": 1281,
+              "agente": "Astra",
+              "stats": {
+                "overall": {
+                  "rating": 0.95,
+                  "acs": 138.0,
+                  "kills": 8,
+                  "deaths": 8,
+                  "assists": 6,
+                  "kd_diff": 0,
+                  "kast": 0.69,
+                  "adr": 88.0,
+                  "hs_percent": 0.39,
+                  "first_kills": 2,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 1
+                },
+                "attack": {
+                  "rating": 1.22,
+                  "acs": 103.0,
+                  "kills": 2,
+                  "deaths": 1,
+                  "assists": 2,
+                  "kd_diff": 1,
+                  "kast": 0.75,
+                  "adr": 75.0,
+                  "hs_percent": 1.0,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 0.86,
+                  "acs": 151.0,
+                  "kills": 6,
+                  "deaths": 7,
+                  "assists": 4,
+                  "kd_diff": -1,
+                  "kast": 0.67,
+                  "adr": 92.0,
+                  "hs_percent": 0.31,
+                  "first_kills": 2,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 1
+                }
+              }
+            }
+          ],
+          "composicao": [
+            "Astra",
+            "Cypher",
+            "Iso",
+            "Jett",
+            "Sova"
+          ]
+        },
+        {
+          "serie_id": 795391,
+          "game_id": 299241,
+          "mapa": "Lotus",
+          "adversario": "MIR",
+          "adversario_id": 17945,
+          "data": "2026-11-28",
+          "placar": [
+            4,
+            13
+          ],
+          "vitoria": false,
+          "rounds_ataque": 1,
+          "rounds_defesa": 3,
+          "jogadores": [
+            {
+              "nome": "MOLSI",
+              "id": 1281,
+              "agente": "Omen",
+              "stats": {
+                "overall": {
+                  "rating": 1.01,
+                  "acs": 181.0,
+                  "kills": 11,
+                  "deaths": 15,
+                  "assists": 4,
+                  "kd_diff": -4,
+                  "kast": 0.59,
+                  "adr": 139.0,
+                  "hs_percent": 0.34,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "attack": {
+                  "rating": 1.31,
+                  "acs": 226.0,
+                  "kills": 4,
+                  "deaths": 4,
+                  "assists": 1,
+                  "kd_diff": 0,
+                  "kast": 0.4,
+                  "adr": 163.0,
+                  "hs_percent": 0.5,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 0.88,
+                  "acs": 163.0,
+                  "kills": 7,
+                  "deaths": 11,
+                  "assists": 3,
+                  "kd_diff": -4,
+                  "kast": 0.67,
+                  "adr": 129.0,
+                  "hs_percent": 0.28,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                }
+              }
+            },
+            {
+              "nome": "nataNk",
+              "id": 5004,
+              "agente": "Fade",
+              "stats": {
+                "overall": {
+                  "rating": 0.89,
+                  "acs": 168.0,
+                  "kills": 9,
+                  "deaths": 14,
+                  "assists": 7,
+                  "kd_diff": -5,
+                  "kast": 0.65,
+                  "adr": 112.0,
+                  "hs_percent": 0.19,
+                  "first_kills": 2,
+                  "first_deaths": 2,
+                  "fk_fd_diff": 0
+                },
+                "attack": {
+                  "rating": 1.06,
+                  "acs": 206.0,
+                  "kills": 4,
+                  "deaths": 4,
+                  "assists": 1,
+                  "kd_diff": 0,
+                  "kast": 0.6,
+                  "adr": 115.0,
+                  "hs_percent": 0.11,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                },
+                "defend": {
+                  "rating": 0.82,
+                  "acs": 153.0,
+                  "kills": 5,
+                  "deaths": 10,
+                  "assists": 6,
+                  "kd_diff": -5,
+                  "kast": 0.67,
+                  "adr": 111.0,
+                  "hs_percent": 0.24,
+                  "first_kills": 0,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -2
+                }
+              }
+            },
+            {
+              "nome": "Saiz",
+              "id": 7220,
+              "agente": "Cypher",
+              "stats": {
+                "overall": {
+                  "rating": 0.84,
+                  "acs": 195.0,
+                  "kills": 9,
+                  "deaths": 15,
+                  "assists": 8,
+                  "kd_diff": -6,
+                  "kast": 0.65,
+                  "adr": 135.0,
+                  "hs_percent": 0.28,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                },
+                "attack": {
+                  "rating": 0.06,
+                  "acs": 69.0,
+                  "kills": 0,
+                  "deaths": 5,
+                  "assists": 4,
+                  "kd_diff": -5,
+                  "kast": 0.6,
+                  "adr": 69.0,
+                  "hs_percent": 0.22,
+                  "first_kills": 0,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 1.16,
+                  "acs": 248.0,
+                  "kills": 9,
+                  "deaths": 10,
+                  "assists": 4,
+                  "kd_diff": -1,
+                  "kast": 0.67,
+                  "adr": 163.0,
+                  "hs_percent": 0.29,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                }
+              }
+            },
+            {
+              "nome": "Kamisseq",
+              "id": 4519,
+              "agente": "Yoru",
+              "stats": {
+                "overall": {
+                  "rating": 0.6,
+                  "acs": 148.0,
+                  "kills": 8,
+                  "deaths": 16,
+                  "assists": 3,
+                  "kd_diff": -8,
+                  "kast": 0.47,
+                  "adr": 94.0,
+                  "hs_percent": 0.09,
+                  "first_kills": 2,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 1
+                },
+                "attack": {
+                  "rating": 0.08,
+                  "acs": 41.0,
+                  "kills": 0,
+                  "deaths": 5,
+                  "assists": 1,
+                  "kd_diff": -5,
+                  "kast": 0.2,
+                  "adr": 41.0,
+                  "hs_percent": 0.0,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                },
+                "defend": {
+                  "rating": 0.81,
+                  "acs": 194.0,
+                  "kills": 8,
+                  "deaths": 11,
+                  "assists": 2,
+                  "kd_diff": -3,
+                  "kast": 0.58,
+                  "adr": 116.0,
+                  "hs_percent": 0.11,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                }
+              }
+            },
+            {
+              "nome": "Chadi",
+              "id": 6925,
+              "agente": "Neon",
+              "stats": {
+                "overall": {
+                  "rating": 0.49,
+                  "acs": 108.0,
+                  "kills": 7,
+                  "deaths": 14,
+                  "assists": 3,
+                  "kd_diff": -7,
+                  "kast": 0.53,
+                  "adr": 86.0,
+                  "hs_percent": 0.35,
+                  "first_kills": 1,
+                  "first_deaths": 5,
+                  "fk_fd_diff": -4
+                },
+                "attack": {
+                  "rating": 0.25,
+                  "acs": 54.0,
+                  "kills": 1,
+                  "deaths": 4,
+                  "assists": 2,
+                  "kd_diff": -3,
+                  "kast": 0.4,
+                  "adr": 51.0,
+                  "hs_percent": 0.67,
+                  "first_kills": 0,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -2
+                },
+                "defend": {
+                  "rating": 0.59,
+                  "acs": 131.0,
+                  "kills": 6,
+                  "deaths": 10,
+                  "assists": 1,
+                  "kd_diff": -4,
+                  "kast": 0.58,
+                  "adr": 100.0,
+                  "hs_percent": 0.3,
+                  "first_kills": 1,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -2
+                }
+              }
+            }
+          ],
+          "composicao": [
+            "Cypher",
+            "Fade",
+            "Neon",
+            "Omen",
+            "Yoru"
+          ]
+        },
+        {
+          "serie_id": 795391,
+          "game_id": 299242,
+          "mapa": "Sunset",
+          "adversario": "MIR",
+          "adversario_id": 17945,
+          "data": "2026-11-28",
+          "placar": [
+            9,
+            13
+          ],
+          "vitoria": false,
+          "rounds_ataque": 4,
+          "rounds_defesa": 5,
+          "jogadores": [
+            {
+              "nome": "Kamisseq",
+              "id": 4519,
+              "agente": "Omen",
+              "stats": {
+                "overall": {
+                  "rating": 1.36,
+                  "acs": 259.0,
+                  "kills": 22,
+                  "deaths": 17,
+                  "assists": 4,
+                  "kd_diff": 5,
+                  "kast": 0.86,
+                  "adr": 168.0,
+                  "hs_percent": 0.34,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "attack": {
+                  "rating": 1.25,
+                  "acs": 260.0,
+                  "kills": 12,
+                  "deaths": 10,
+                  "assists": 1,
+                  "kd_diff": 2,
+                  "kast": 0.75,
+                  "adr": 165.0,
+                  "hs_percent": 0.38,
+                  "first_kills": 0,
+                  "first_deaths": 1,
+                  "fk_fd_diff": -1
+                },
+                "defend": {
+                  "rating": 1.49,
+                  "acs": 258.0,
+                  "kills": 10,
+                  "deaths": 7,
+                  "assists": 3,
+                  "kd_diff": 3,
+                  "kast": 1.0,
+                  "adr": 172.0,
+                  "hs_percent": 0.3,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "MOLSI",
+              "id": 1281,
+              "agente": "Sova",
+              "stats": {
+                "overall": {
+                  "rating": 1.15,
+                  "acs": 232.0,
+                  "kills": 16,
+                  "deaths": 17,
+                  "assists": 7,
+                  "kd_diff": -1,
+                  "kast": 0.73,
+                  "adr": 155.0,
+                  "hs_percent": 0.29,
+                  "first_kills": 3,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 3
+                },
+                "attack": {
+                  "rating": 1.04,
+                  "acs": 227.0,
+                  "kills": 8,
+                  "deaths": 10,
+                  "assists": 2,
+                  "kd_diff": -2,
+                  "kast": 0.58,
+                  "adr": 160.0,
+                  "hs_percent": 0.26,
+                  "first_kills": 2,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 2
+                },
+                "defend": {
+                  "rating": 1.29,
+                  "acs": 239.0,
+                  "kills": 8,
+                  "deaths": 7,
+                  "assists": 5,
+                  "kd_diff": 1,
+                  "kast": 0.9,
+                  "adr": 148.0,
+                  "hs_percent": 0.33,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                }
+              }
+            },
+            {
+              "nome": "Saiz",
+              "id": 7220,
+              "agente": "Chamber",
+              "stats": {
+                "overall": {
+                  "rating": 1.04,
+                  "acs": 234.0,
+                  "kills": 18,
+                  "deaths": 20,
+                  "assists": 2,
+                  "kd_diff": -2,
+                  "kast": 0.68,
+                  "adr": 150.0,
+                  "hs_percent": 0.42,
+                  "first_kills": 2,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 1
+                },
+                "attack": {
+                  "rating": 0.98,
+                  "acs": 187.0,
+                  "kills": 8,
+                  "deaths": 11,
+                  "assists": 0,
+                  "kd_diff": -3,
+                  "kast": 0.67,
+                  "adr": 124.0,
+                  "hs_percent": 0.41,
+                  "first_kills": 1,
+                  "first_deaths": 0,
+                  "fk_fd_diff": 1
+                },
+                "defend": {
+                  "rating": 1.12,
+                  "acs": 291.0,
+                  "kills": 10,
+                  "deaths": 9,
+                  "assists": 2,
+                  "kd_diff": 1,
+                  "kast": 0.7,
+                  "adr": 182.0,
+                  "hs_percent": 0.44,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                }
+              }
+            },
+            {
+              "nome": "nataNk",
+              "id": 5004,
+              "agente": "Sage",
+              "stats": {
+                "overall": {
+                  "rating": 0.39,
+                  "acs": 129.0,
+                  "kills": 8,
+                  "deaths": 20,
+                  "assists": 7,
+                  "kd_diff": -12,
+                  "kast": 0.64,
+                  "adr": 93.0,
+                  "hs_percent": 0.22,
+                  "first_kills": 2,
+                  "first_deaths": 3,
+                  "fk_fd_diff": -1
+                },
+                "attack": {
+                  "rating": 0.41,
+                  "acs": 103.0,
+                  "kills": 3,
+                  "deaths": 11,
+                  "assists": 4,
+                  "kd_diff": -8,
+                  "kast": 0.67,
+                  "adr": 84.0,
+                  "hs_percent": 0.14,
+                  "first_kills": 1,
+                  "first_deaths": 1,
+                  "fk_fd_diff": 0
+                },
+                "defend": {
+                  "rating": 0.37,
+                  "acs": 161.0,
+                  "kills": 5,
+                  "deaths": 9,
+                  "assists": 3,
+                  "kd_diff": -4,
+                  "kast": 0.6,
+                  "adr": 105.0,
+                  "hs_percent": 0.36,
+                  "first_kills": 1,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -1
+                }
+              }
+            },
+            {
+              "nome": "Chadi",
+              "id": 6925,
+              "agente": "Neon",
+              "stats": {
+                "overall": {
+                  "rating": 0.34,
+                  "acs": 103.0,
+                  "kills": 8,
+                  "deaths": 20,
+                  "assists": 4,
+                  "kd_diff": -12,
+                  "kast": 0.55,
+                  "adr": 66.0,
+                  "hs_percent": 0.59,
+                  "first_kills": 2,
+                  "first_deaths": 7,
+                  "fk_fd_diff": -5
+                },
+                "attack": {
+                  "rating": 0.26,
+                  "acs": 87.0,
+                  "kills": 3,
+                  "deaths": 11,
+                  "assists": 2,
+                  "kd_diff": -8,
+                  "kast": 0.5,
+                  "adr": 60.0,
+                  "hs_percent": 0.71,
+                  "first_kills": 1,
+                  "first_deaths": 5,
+                  "fk_fd_diff": -4
+                },
+                "defend": {
+                  "rating": 0.44,
+                  "acs": 124.0,
+                  "kills": 5,
+                  "deaths": 9,
+                  "assists": 2,
+                  "kd_diff": -4,
+                  "kast": 0.6,
+                  "adr": 73.0,
+                  "hs_percent": 0.5,
+                  "first_kills": 1,
+                  "first_deaths": 2,
+                  "fk_fd_diff": -1
+                }
+              }
+            }
+          ],
+          "composicao": [
+            "Chamber",
+            "Neon",
+            "Omen",
+            "Sage",
             "Sova"
           ]
         }
@@ -35710,6 +41090,22 @@
     "795390": {
       "ultima_coleta": "2026-11-28T18:56:03.734581+00:00",
       "data": "2026-11-28"
+    },
+    "795389": {
+      "ultima_coleta": "2026-11-29T00:35:26.552489+00:00",
+      "data": "2026-11-28"
+    },
+    "795391": {
+      "ultima_coleta": "2026-11-29T00:35:27.960491+00:00",
+      "data": "2026-11-28"
+    },
+    "795392": {
+      "ultima_coleta": "2026-11-29T00:35:29.368839+00:00",
+      "data": "2026-11-28"
+    },
+    "795393": {
+      "ultima_coleta": "2026-11-29T00:35:30.776348+00:00",
+      "data": "2026-11-28"
     }
   },
   "meta": {
@@ -35718,10 +41114,10 @@
     "nome_evento": "VCT 2027 EMEA Kickoff Europe Qualifier Playoffs",
     "regiao": "emea",
     "subregiao": "europe",
-    "ultima_sincronizacao": "2026-11-28T18:56:04.780830+00:00",
+    "ultima_sincronizacao": "2026-11-29T00:35:31.818366+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false,
-    "ultima_atualizacao": "2026-11-28T18:56:03.734599+00:00"
+    "ultima_atualizacao": "2026-11-29T00:35:30.776363+00:00"
   },
   "partidas": {
     "794016": {
@@ -36127,7 +41523,7 @@
     "795389": {
       "serie_id": 795389,
       "data": "2026-11-28",
-      "status": "live",
+      "status": "completed",
       "equipes": [
         {
           "team_id": 14461,
@@ -36159,7 +41555,7 @@
     "795391": {
       "serie_id": 795391,
       "data": "2026-11-28",
-      "status": "live",
+      "status": "completed",
       "equipes": [
         {
           "team_id": 17945,
@@ -36175,7 +41571,7 @@
     "795392": {
       "serie_id": 795392,
       "data": "2026-11-28",
-      "status": "live",
+      "status": "completed",
       "equipes": [
         {
           "team_id": 876,
@@ -36191,7 +41587,7 @@
     "795393": {
       "serie_id": 795393,
       "data": "2026-11-28",
-      "status": "live",
+      "status": "completed",
       "equipes": [
         {
           "team_id": 7967,
@@ -36203,6 +41599,54 @@
         }
       ],
       "url": "https://www.vlr.gg/795393"
+    },
+    "795584": {
+      "serie_id": 795584,
+      "data": "2026-11-29",
+      "status": "upcoming",
+      "equipes": [
+        {
+          "team_id": 7967,
+          "nome": "Mandatory"
+        },
+        {
+          "team_id": 876,
+          "nome": "Enterprise Esports"
+        }
+      ],
+      "url": "https://www.vlr.gg/795584"
+    },
+    "795586": {
+      "serie_id": 795586,
+      "data": "2026-11-29",
+      "status": "upcoming",
+      "equipes": [
+        {
+          "team_id": 19391,
+          "nome": "WIP Esports"
+        },
+        {
+          "team_id": 18494,
+          "nome": "F9 EICAR"
+        }
+      ],
+      "url": "https://www.vlr.gg/795586"
+    },
+    "795585": {
+      "serie_id": 795585,
+      "data": "2026-11-29",
+      "status": "upcoming",
+      "equipes": [
+        {
+          "team_id": 11232,
+          "nome": "Joblife"
+        },
+        {
+          "team_id": 17945,
+          "nome": "MIR"
+        }
+      ],
+      "url": "https://www.vlr.gg/795585"
     }
   }
 }
