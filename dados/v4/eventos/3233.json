@@ -44892,7 +44892,7 @@
     "nome_evento": "VCT 2027 EMEA Kickoff Europe Qualifier Playoffs",
     "regiao": "emea",
     "subregiao": "europe",
-    "ultima_sincronizacao": "2026-11-30T00:08:49.959039+00:00",
+    "ultima_sincronizacao": "2026-11-30T08:13:22.583914+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false,
     "ultima_atualizacao": "2026-11-30T00:08:48.926692+00:00"
@@ -45425,6 +45425,84 @@
         }
       ],
       "url": "https://www.vlr.gg/795585"
+    },
+    "795817": {
+      "serie_id": 795817,
+      "data": "2026-12-03",
+      "status": "upcoming",
+      "equipes": [
+        {
+          "team_id": 14478,
+          "nome": "Eintracht Frankfurt"
+        },
+        {
+          "team_id": 7967,
+          "nome": "Mandatory"
+        }
+      ],
+      "url": "https://www.vlr.gg/795817"
+    },
+    "795821": {
+      "serie_id": 795821,
+      "data": "2026-12-03",
+      "status": "upcoming",
+      "equipes": [
+        {
+          "team_id": 21715,
+          "nome": "Natus Vincere Junior"
+        },
+        {
+          "team_id": 18494,
+          "nome": "F9 EICAR"
+        }
+      ],
+      "url": "https://www.vlr.gg/795821"
+    },
+    "795818": {
+      "serie_id": 795818,
+      "data": "2026-12-03",
+      "status": "upcoming",
+      "equipes": [
+        {
+          "team_id": 17945,
+          "nome": "MIR"
+        },
+        {
+          "team_id": 5214,
+          "nome": "CGN Esports"
+        }
+      ],
+      "url": "https://www.vlr.gg/795818"
+    },
+    "795822": {
+      "serie_id": 795822,
+      "data": "2026-12-03",
+      "status": "upcoming",
+      "equipes": [
+        {
+          "team_id": 4616,
+          "nome": "UCAM Esports Club"
+        },
+        {
+          "team_id": 14461,
+          "nome": "Barça eSports"
+        }
+      ],
+      "url": "https://www.vlr.gg/795822"
+    },
+    "795823": {
+      "serie_id": 795823,
+      "data": "2026-12-04",
+      "status": "upcoming",
+      "equipes": [],
+      "url": "https://www.vlr.gg/795823"
+    },
+    "795819": {
+      "serie_id": 795819,
+      "data": "2026-12-05",
+      "status": "upcoming",
+      "equipes": [],
+      "url": "https://www.vlr.gg/795819"
     }
   }
 }
