@@ -15,6 +15,21 @@
       "team_id": 25492,
       "nome": "BOOM Team Secret",
       "mapas": []
+    },
+    "4330": {
+      "team_id": 4330,
+      "nome": "Fancy United Esports",
+      "mapas": []
+    },
+    "3136": {
+      "team_id": 3136,
+      "nome": "Oasis Gaming",
+      "mapas": []
+    },
+    "17167": {
+      "team_id": 17167,
+      "nome": "Xipto Esports",
+      "mapas": []
     }
   },
   "series": {},
@@ -24,7 +39,7 @@
     "nome_evento": "VCT 2027 Pacific Kickoff Sea Qualifier Playoffs",
     "regiao": "pacific",
     "subregiao": "southeast_asia",
-    "ultima_sincronizacao": "2026-11-30T08:13:23.299505+00:00",
+    "ultima_sincronizacao": "2026-11-30T21:26:32.341273+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },
