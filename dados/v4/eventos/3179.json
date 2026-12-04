@@ -37886,7 +37886,7 @@
     "nome_evento": "VCT 2027 America Kickoff North America Qualifier Playoffs",
     "regiao": "americas",
     "subregiao": "north_america",
-    "ultima_sincronizacao": "2026-12-04T16:58:38.394021+00:00",
+    "ultima_sincronizacao": "2026-12-04T23:54:01.490766+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false,
     "ultima_atualizacao": "2026-12-04T07:53:24.983744+00:00"
@@ -38375,7 +38375,7 @@
     "793741": {
       "serie_id": 793741,
       "data": "2026-12-04",
-      "status": "upcoming",
+      "status": "live",
       "equipes": [
         {
           "team_id": 5038,
