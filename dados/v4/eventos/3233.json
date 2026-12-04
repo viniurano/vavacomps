@@ -49750,7 +49750,7 @@
     "nome_evento": "VCT 2027 EMEA Kickoff Europe Qualifier Playoffs",
     "regiao": "emea",
     "subregiao": "europe",
-    "ultima_sincronizacao": "2026-12-04T07:53:46.023608+00:00",
+    "ultima_sincronizacao": "2026-12-04T16:58:51.938156+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false,
     "ultima_atualizacao": "2026-12-04T07:53:44.964079+00:00"
@@ -50351,7 +50351,7 @@
     "795823": {
       "serie_id": 795823,
       "data": "2026-12-04",
-      "status": "upcoming",
+      "status": "live",
       "equipes": [
         {
           "team_id": 18494,
