@@ -30,6 +30,21 @@
       "team_id": 17167,
       "nome": "Xipto Esports",
       "mapas": []
+    },
+    "24631": {
+      "team_id": 24631,
+      "nome": "GODX",
+      "mapas": []
+    },
+    "22130": {
+      "team_id": 22130,
+      "nome": "Jade Lions",
+      "mapas": []
+    },
+    "26034": {
+      "team_id": 26034,
+      "nome": "M&M",
+      "mapas": []
     }
   },
   "series": {},
@@ -39,7 +54,7 @@
     "nome_evento": "VCT 2027 Pacific Kickoff Sea Qualifier Playoffs",
     "regiao": "pacific",
     "subregiao": "southeast_asia",
-    "ultima_sincronizacao": "2026-12-05T07:40:41.844108+00:00",
+    "ultima_sincronizacao": "2026-12-05T17:11:46.291873+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },
