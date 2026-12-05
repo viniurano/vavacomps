@@ -45,6 +45,11 @@
       "team_id": 14461,
       "nome": "Barça eSports",
       "mapas": []
+    },
+    "7967": {
+      "team_id": 7967,
+      "nome": "Mandatory",
+      "mapas": []
     }
   },
   "series": {},
@@ -54,7 +59,7 @@
     "nome_evento": "VCT 2027 EMEA Kickoff",
     "regiao": "emea",
     "subregiao": null,
-    "ultima_sincronizacao": "2026-12-05T17:11:32.665677+00:00",
+    "ultima_sincronizacao": "2026-12-05T23:16:32.072989+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },
