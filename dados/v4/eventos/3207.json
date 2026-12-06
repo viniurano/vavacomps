@@ -54,9 +54,144 @@
     "nome_evento": "VCT 2027 Pacific Kickoff Sea Qualifier Playoffs",
     "regiao": "pacific",
     "subregiao": "southeast_asia",
-    "ultima_sincronizacao": "2026-12-05T23:16:48.574864+00:00",
+    "ultima_sincronizacao": "2026-12-06T07:27:50.887840+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },
-  "partidas": {}
+  "partidas": {
+    "798083": {
+      "serie_id": 798083,
+      "data": "2026-12-07",
+      "status": "upcoming",
+      "equipes": [
+        {
+          "team_id": 25492,
+          "nome": "BOOM Team Secret"
+        },
+        {
+          "team_id": 17167,
+          "nome": "Xipto Esports"
+        }
+      ],
+      "url": "https://www.vlr.gg/798083"
+    },
+    "798084": {
+      "serie_id": 798084,
+      "data": "2026-12-07",
+      "status": "upcoming",
+      "equipes": [
+        {
+          "team_id": 24631,
+          "nome": "GODX"
+        },
+        {
+          "team_id": 3136,
+          "nome": "Oasis Gaming"
+        }
+      ],
+      "url": "https://www.vlr.gg/798084"
+    },
+    "798085": {
+      "serie_id": 798085,
+      "data": "2026-12-08",
+      "status": "upcoming",
+      "equipes": [
+        {
+          "team_id": 4330,
+          "nome": "Fancy United Esports"
+        },
+        {
+          "team_id": 26034,
+          "nome": "M&M"
+        }
+      ],
+      "url": "https://www.vlr.gg/798085"
+    },
+    "798086": {
+      "serie_id": 798086,
+      "data": "2026-12-08",
+      "status": "upcoming",
+      "equipes": [
+        {
+          "team_id": 22130,
+          "nome": "Jade Lions"
+        },
+        {
+          "team_id": 623,
+          "nome": "Sharper Esports"
+        }
+      ],
+      "url": "https://www.vlr.gg/798086"
+    },
+    "798087": {
+      "serie_id": 798087,
+      "data": "2026-12-08",
+      "status": "upcoming",
+      "equipes": [],
+      "url": "https://www.vlr.gg/798087"
+    },
+    "798088": {
+      "serie_id": 798088,
+      "data": "2026-12-09",
+      "status": "upcoming",
+      "equipes": [],
+      "url": "https://www.vlr.gg/798088"
+    },
+    "798091": {
+      "serie_id": 798091,
+      "data": "2026-12-09",
+      "status": "upcoming",
+      "equipes": [],
+      "url": "https://www.vlr.gg/798091"
+    },
+    "798092": {
+      "serie_id": 798092,
+      "data": "2026-12-09",
+      "status": "upcoming",
+      "equipes": [],
+      "url": "https://www.vlr.gg/798092"
+    },
+    "798093": {
+      "serie_id": 798093,
+      "data": "2026-12-10",
+      "status": "upcoming",
+      "equipes": [],
+      "url": "https://www.vlr.gg/798093"
+    },
+    "798094": {
+      "serie_id": 798094,
+      "data": "2026-12-10",
+      "status": "upcoming",
+      "equipes": [],
+      "url": "https://www.vlr.gg/798094"
+    },
+    "798089": {
+      "serie_id": 798089,
+      "data": "2026-12-11",
+      "status": "upcoming",
+      "equipes": [],
+      "url": "https://www.vlr.gg/798089"
+    },
+    "798095": {
+      "serie_id": 798095,
+      "data": "2026-12-11",
+      "status": "upcoming",
+      "equipes": [],
+      "url": "https://www.vlr.gg/798095"
+    },
+    "798096": {
+      "serie_id": 798096,
+      "data": "2026-12-12",
+      "status": "upcoming",
+      "equipes": [],
+      "url": "https://www.vlr.gg/798096"
+    },
+    "798090": {
+      "serie_id": 798090,
+      "data": "2026-12-13",
+      "status": "upcoming",
+      "equipes": [],
+      "url": "https://www.vlr.gg/798090"
+    }
+  }
 }
