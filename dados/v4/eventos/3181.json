@@ -40,6 +40,11 @@
       "team_id": 5448,
       "nome": "ZETA DIVISION",
       "mapas": []
+    },
+    "11229": {
+      "team_id": 11229,
+      "nome": "VARREL",
+      "mapas": []
     }
   },
   "series": {},
@@ -49,7 +54,7 @@
     "nome_evento": "VCT 2027 Pacific Kickoff",
     "regiao": "pacific",
     "subregiao": null,
-    "ultima_sincronizacao": "2026-12-06T07:27:46.050399+00:00",
+    "ultima_sincronizacao": "2026-12-06T17:05:44.700551+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },

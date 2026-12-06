@@ -13,7 +13,7 @@
     },
     "25492": {
       "team_id": 25492,
-      "nome": "BOOM Team Secret",
+      "nome": "Team Secret x BOOM",
       "mapas": []
     },
     "4330": {
@@ -54,7 +54,7 @@
     "nome_evento": "VCT 2027 Pacific Kickoff Sea Qualifier Playoffs",
     "regiao": "pacific",
     "subregiao": "southeast_asia",
-    "ultima_sincronizacao": "2026-12-06T07:27:50.887840+00:00",
+    "ultima_sincronizacao": "2026-12-06T17:05:49.713726+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },
@@ -66,7 +66,7 @@
       "equipes": [
         {
           "team_id": 25492,
-          "nome": "BOOM Team Secret"
+          "nome": "Team Secret x BOOM"
         },
         {
           "team_id": 17167,
