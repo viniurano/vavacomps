@@ -44892,7 +44892,7 @@
     "nome_evento": "VCT 2027 America Kickoff Brazil Qualifier Playoffs",
     "regiao": "americas",
     "subregiao": "brazil",
-    "ultima_sincronizacao": "2026-12-06T17:05:20.589940+00:00",
+    "ultima_sincronizacao": "2026-12-06T23:20:06.363594+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false,
     "ultima_atualizacao": "2026-12-06T07:27:04.634983+00:00"
@@ -45429,7 +45429,7 @@
     "792055": {
       "serie_id": 792055,
       "data": "2026-12-06",
-      "status": "upcoming",
+      "status": "live",
       "equipes": [
         {
           "team_id": 15072,

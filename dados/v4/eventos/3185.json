@@ -18410,7 +18410,7 @@
     "nome_evento": "VCT 2027 America Kickoff LATAM South Qualifier Playoffs",
     "regiao": "americas",
     "subregiao": "latam",
-    "ultima_sincronizacao": "2026-12-06T17:05:32.233998+00:00",
+    "ultima_sincronizacao": "2026-12-06T23:20:17.428772+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false,
     "ultima_atualizacao": "2026-12-06T07:27:18.494670+00:00"
@@ -18659,7 +18659,7 @@
     "794844": {
       "serie_id": 794844,
       "data": "2026-12-06",
-      "status": "upcoming",
+      "status": "live",
       "equipes": [
         {
           "team_id": 367,

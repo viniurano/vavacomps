@@ -50,6 +50,11 @@
       "team_id": 7967,
       "nome": "Mandatory",
       "mapas": []
+    },
+    "4572": {
+      "team_id": 4572,
+      "nome": "Galatasaray Esports",
+      "mapas": []
     }
   },
   "series": {},
@@ -59,7 +64,7 @@
     "nome_evento": "VCT 2027 EMEA Kickoff",
     "regiao": "emea",
     "subregiao": null,
-    "ultima_sincronizacao": "2026-12-06T17:05:44.143062+00:00",
+    "ultima_sincronizacao": "2026-12-06T23:20:29.163123+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },
