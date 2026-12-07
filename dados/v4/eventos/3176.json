@@ -55,6 +55,11 @@
       "team_id": 4572,
       "nome": "Galatasaray Esports",
       "mapas": []
+    },
+    "23069": {
+      "team_id": 23069,
+      "nome": "Mix My Miks",
+      "mapas": []
     }
   },
   "series": {},
@@ -64,7 +69,7 @@
     "nome_evento": "VCT 2027 EMEA Kickoff",
     "regiao": "emea",
     "subregiao": null,
-    "ultima_sincronizacao": "2026-12-06T23:20:29.163123+00:00",
+    "ultima_sincronizacao": "2026-12-07T08:02:21.506528+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },

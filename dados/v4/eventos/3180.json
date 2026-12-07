@@ -1,6 +1,17 @@
 {
   "event_id": 3180,
-  "equipes": {},
+  "equipes": {
+    "18622": {
+      "team_id": 18622,
+      "nome": "ELEVATE",
+      "mapas": []
+    },
+    "5038": {
+      "team_id": 5038,
+      "nome": "YFP",
+      "mapas": []
+    }
+  },
   "series": {},
   "meta": {
     "fonte": "VLR.gg",
@@ -8,7 +19,7 @@
     "nome_evento": "VCT 2027 America Kickoff Last Chance Qualifier",
     "regiao": "americas",
     "subregiao": null,
-    "ultima_sincronizacao": "2026-12-06T23:20:06.490014+00:00",
+    "ultima_sincronizacao": "2026-12-07T08:01:53.904342+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },

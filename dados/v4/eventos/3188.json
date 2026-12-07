@@ -1,6 +1,17 @@
 {
   "event_id": 3188,
-  "equipes": {},
+  "equipes": {
+    "367": {
+      "team_id": 367,
+      "nome": "9z Globant",
+      "mapas": []
+    },
+    "23777": {
+      "team_id": 23777,
+      "nome": "LEONES",
+      "mapas": []
+    }
+  },
   "series": {},
   "meta": {
     "fonte": "VLR.gg",
@@ -8,9 +19,26 @@
     "nome_evento": "VCT 2027 America Kickoff LATAM Final",
     "regiao": "americas",
     "subregiao": "latam",
-    "ultima_sincronizacao": "2026-12-06T23:20:06.568001+00:00",
+    "ultima_sincronizacao": "2026-12-07T08:01:54.477135+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },
-  "partidas": {}
+  "partidas": {
+    "798650": {
+      "serie_id": 798650,
+      "data": "2026-12-16",
+      "status": "upcoming",
+      "equipes": [
+        {
+          "team_id": 367,
+          "nome": "9z Globant"
+        },
+        {
+          "team_id": 23777,
+          "nome": "LEONES"
+        }
+      ],
+      "url": "https://www.vlr.gg/798650"
+    }
+  }
 }

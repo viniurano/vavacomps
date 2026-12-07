@@ -182,8 +182,8 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3178/vct-2027-americas-kickoff",
       "scope": "main",
-      "last_sync_at": "2026-12-06T23:20:29.004401+00:00",
-      "teams_count": 8,
+      "last_sync_at": "2026-12-07T08:02:21.315228+00:00",
+      "teams_count": 10,
       "matches_count": 0
     },
     {
@@ -197,9 +197,9 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3188/vct-2027-america-kickoff-latam-final",
       "scope": "main",
-      "last_sync_at": "2026-12-06T23:20:06.568273+00:00",
-      "teams_count": 0,
-      "matches_count": 0
+      "last_sync_at": "2026-12-07T08:01:54.477497+00:00",
+      "teams_count": 2,
+      "matches_count": 1
     },
     {
       "id": 3182,
@@ -212,7 +212,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3182/vct-2027-china-kickoff",
       "scope": "main",
-      "last_sync_at": "2026-12-06T23:20:29.077619+00:00",
+      "last_sync_at": "2026-12-07T08:02:21.405715+00:00",
       "teams_count": 10,
       "matches_count": 0
     },
@@ -227,8 +227,8 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3176/vct-2027-emea-kickoff",
       "scope": "main",
-      "last_sync_at": "2026-12-06T23:20:29.163452+00:00",
-      "teams_count": 11,
+      "last_sync_at": "2026-12-07T08:02:21.506958+00:00",
+      "teams_count": 12,
       "matches_count": 0
     },
     {
@@ -242,7 +242,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3181/vct-2027-pacific-kickoff",
       "scope": "main",
-      "last_sync_at": "2026-12-06T23:20:29.419989+00:00",
+      "last_sync_at": "2026-12-07T08:02:21.781698+00:00",
       "teams_count": 9,
       "matches_count": 0
     },
@@ -257,8 +257,8 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3180/vct-2027-america-kickoff-last-chance-qualifier",
       "scope": "qualifier",
-      "last_sync_at": "2026-12-06T23:20:06.490327+00:00",
-      "teams_count": 0,
+      "last_sync_at": "2026-12-07T08:01:53.904666+00:00",
+      "teams_count": 2,
       "matches_count": 0
     },
     {
@@ -272,7 +272,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3236/vct-2027-pacific-kickoff-last-chance",
       "scope": "main",
-      "last_sync_at": "2026-12-06T23:20:29.490720+00:00",
+      "last_sync_at": "2026-12-07T08:02:21.870671+00:00",
       "teams_count": 3,
       "matches_count": 0
     },
@@ -284,10 +284,10 @@
       "competition": "qualifiers",
       "region": "americas",
       "subregion": "brazil",
-      "status": "upcoming",
+      "status": "completed",
       "url": "https://www.vlr.gg/event/3183/vct-2027-america-kickoff-brazil-qualifier-playoffs",
       "scope": "qualifier",
-      "last_sync_at": "2026-12-06T23:20:06.398585+00:00",
+      "last_sync_at": "2026-12-07T08:01:53.804758+00:00",
       "teams_count": 8,
       "matches_count": 34
     },
@@ -299,10 +299,10 @@
       "competition": "qualifiers",
       "region": "americas",
       "subregion": "latam",
-      "status": "upcoming",
+      "status": "completed",
       "url": "https://www.vlr.gg/event/3184/vct-2027-america-kickoff-latam-north-qualifier-playoffs",
       "scope": "qualifier",
-      "last_sync_at": "2026-12-06T23:20:12.004379+00:00",
+      "last_sync_at": "2026-12-07T08:02:01.359165+00:00",
       "teams_count": 4,
       "matches_count": 16
     },
@@ -314,10 +314,10 @@
       "competition": "qualifiers",
       "region": "americas",
       "subregion": "latam",
-      "status": "upcoming",
+      "status": "completed",
       "url": "https://www.vlr.gg/event/3185/vct-2027-america-kickoff-latam-south-qualifier-playoffs",
       "scope": "qualifier",
-      "last_sync_at": "2026-12-06T23:20:17.443208+00:00",
+      "last_sync_at": "2026-12-07T08:02:08.243604+00:00",
       "teams_count": 4,
       "matches_count": 16
     },
@@ -329,10 +329,10 @@
       "competition": "qualifiers",
       "region": "americas",
       "subregion": "north_america",
-      "status": "upcoming",
+      "status": "completed",
       "url": "https://www.vlr.gg/event/3179/vct-2027-america-kickoff-north-america-qualifier-playoffs",
       "scope": "qualifier",
-      "last_sync_at": "2026-12-06T23:20:28.925753+00:00",
+      "last_sync_at": "2026-12-07T08:02:21.223583+00:00",
       "teams_count": 8,
       "matches_count": 34
     },
@@ -362,7 +362,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3207/vct-2027-pacific-kickoff-sea-qualifier-playoffs",
       "scope": "qualifier",
-      "last_sync_at": "2026-12-06T23:20:34.248574+00:00",
+      "last_sync_at": "2026-12-07T08:02:26.642741+00:00",
       "teams_count": 8,
       "matches_count": 14
     },
@@ -377,7 +377,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3192/vct-2027-pacific-cups-1",
       "scope": "main",
-      "last_sync_at": "2026-12-06T23:20:29.253989+00:00",
+      "last_sync_at": "2026-12-07T08:02:21.606239+00:00",
       "teams_count": 0,
       "matches_count": 0
     },
@@ -392,7 +392,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3193/vct-2027-pacific-cups-2",
       "scope": "main",
-      "last_sync_at": "2026-12-06T23:20:29.340741+00:00",
+      "last_sync_at": "2026-12-07T08:02:21.699504+00:00",
       "teams_count": 0,
       "matches_count": 0
     }
@@ -422,6 +422,7 @@
       "region": "americas",
       "subregion": "brazil",
       "events": [
+        3178,
         3183
       ]
     },
@@ -440,7 +441,8 @@
       "region": "americas",
       "subregion": "latam",
       "events": [
-        3185
+        3185,
+        3188
       ]
     },
     {
@@ -621,6 +623,7 @@
       "region": "americas",
       "subregion": "brazil",
       "events": [
+        3180,
         3183
       ]
     },
@@ -873,7 +876,8 @@
       "region": "americas",
       "subregion": "latam",
       "events": [
-        3184
+        3184,
+        3188
       ]
     },
     {
@@ -992,6 +996,15 @@
       "subregion": "europe",
       "events": [
         3233
+      ]
+    },
+    {
+      "team_id": 23069,
+      "name": "Mix My Miks",
+      "region": "emea",
+      "subregion": null,
+      "events": [
+        3176
       ]
     },
     {
@@ -1153,6 +1166,7 @@
       "region": "americas",
       "subregion": "north_america",
       "events": [
+        3178,
         3179
       ]
     },
@@ -1405,7 +1419,8 @@
       "region": "americas",
       "subregion": "north_america",
       "events": [
-        3179
+        3179,
+        3180
       ]
     },
     {
@@ -1418,5 +1433,5 @@
       ]
     }
   ],
-  "last_sync_at": "2026-12-06T23:20:34.249186+00:00"
+  "last_sync_at": "2026-12-07T08:02:26.643557+00:00"
 }

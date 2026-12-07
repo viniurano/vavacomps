@@ -40,6 +40,16 @@
       "team_id": 2,
       "nome": "Sentinels",
       "mapas": []
+    },
+    "15072": {
+      "team_id": 15072,
+      "nome": "2Game Esports",
+      "mapas": []
+    },
+    "9353": {
+      "team_id": 9353,
+      "nome": "Shopify Rebellion Black",
+      "mapas": []
     }
   },
   "series": {},
@@ -49,7 +59,7 @@
     "nome_evento": "VCT 2027 Americas Kickoff",
     "regiao": "americas",
     "subregiao": null,
-    "ultima_sincronizacao": "2026-12-06T23:20:29.004061+00:00",
+    "ultima_sincronizacao": "2026-12-07T08:02:21.314587+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },
