@@ -2219,7 +2219,7 @@
     "nome_evento": "VCT 2027 Pacific Kickoff Sea Qualifier Playoffs",
     "regiao": "pacific",
     "subregiao": "southeast_asia",
-    "ultima_sincronizacao": "2026-12-07T21:50:25.247854+00:00",
+    "ultima_sincronizacao": "2026-12-08T07:40:14.974874+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false,
     "ultima_atualizacao": "2026-12-07T21:50:24.244283+00:00"
@@ -2259,8 +2259,8 @@
     },
     "798085": {
       "serie_id": 798085,
-      "data": "2026-12-07",
-      "status": "upcoming",
+      "data": "2026-12-08",
+      "status": "live",
       "equipes": [
         {
           "team_id": 4330,
@@ -2307,7 +2307,7 @@
     },
     "798088": {
       "serie_id": 798088,
-      "data": "2026-12-08",
+      "data": "2026-12-09",
       "status": "upcoming",
       "equipes": [],
       "url": "https://www.vlr.gg/798088"
