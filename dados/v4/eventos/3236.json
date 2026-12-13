@@ -15,6 +15,11 @@
       "team_id": 22234,
       "nome": "MeatZn",
       "mapas": []
+    },
+    "623": {
+      "team_id": 623,
+      "nome": "Sharper Esports",
+      "mapas": []
     }
   },
   "series": {},
@@ -24,9 +29,52 @@
     "nome_evento": "VCT 2027 Pacific Kickoff Last Chance",
     "regiao": "pacific",
     "subregiao": null,
-    "ultima_sincronizacao": "2026-12-13T02:51:24.703879+00:00",
+    "ultima_sincronizacao": "2026-12-13T17:32:58.944601+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },
-  "partidas": {}
+  "partidas": {
+    "801733": {
+      "serie_id": 801733,
+      "data": "2026-12-17",
+      "status": "upcoming",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801733"
+    },
+    "801734": {
+      "serie_id": 801734,
+      "data": "2026-12-17",
+      "status": "upcoming",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801734"
+    },
+    "801735": {
+      "serie_id": 801735,
+      "data": "2026-12-18",
+      "status": "upcoming",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801735"
+    },
+    "801737": {
+      "serie_id": 801737,
+      "data": "2026-12-18",
+      "status": "upcoming",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801737"
+    },
+    "801738": {
+      "serie_id": 801738,
+      "data": "2026-12-19",
+      "status": "upcoming",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801738"
+    },
+    "801736": {
+      "serie_id": 801736,
+      "data": "2026-12-20",
+      "status": "upcoming",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801736"
+    }
+  }
 }

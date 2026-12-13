@@ -50,6 +50,11 @@
       "team_id": 18299,
       "nome": "QT DIG∞",
       "mapas": []
+    },
+    "17167": {
+      "team_id": 17167,
+      "nome": "Xipto Esports",
+      "mapas": []
     }
   },
   "series": {},
@@ -59,7 +64,7 @@
     "nome_evento": "VCT 2027 Pacific Kickoff",
     "regiao": "pacific",
     "subregiao": null,
-    "ultima_sincronizacao": "2026-12-13T02:51:24.425084+00:00",
+    "ultima_sincronizacao": "2026-12-13T17:32:56.812887+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },
