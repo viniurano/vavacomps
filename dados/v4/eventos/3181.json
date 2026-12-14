@@ -64,7 +64,7 @@
     "nome_evento": "VCT 2027 Pacific Kickoff",
     "regiao": "pacific",
     "subregiao": null,
-    "ultima_sincronizacao": "2026-12-13T17:32:56.812887+00:00",
+    "ultima_sincronizacao": "2026-12-14T07:51:59.378261+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },
@@ -73,21 +73,48 @@
       "serie_id": 800951,
       "data": "2027-01-11",
       "status": "upcoming",
-      "equipes": [],
+      "equipes": [
+        {
+          "team_id": 18299,
+          "nome": "QT DIG∞"
+        },
+        {
+          "team_id": 17,
+          "nome": "Gen.G"
+        }
+      ],
       "url": "https://www.vlr.gg/800951"
     },
     "800952": {
       "serie_id": 800952,
       "data": "2027-01-11",
       "status": "upcoming",
-      "equipes": [],
+      "equipes": [
+        {
+          "team_id": 5448,
+          "nome": "ZETA DIVISION"
+        },
+        {
+          "team_id": 277,
+          "nome": "Crazy Raccoon"
+        }
+      ],
       "url": "https://www.vlr.gg/800952"
     },
     "800953": {
       "serie_id": 800953,
       "data": "2027-01-12",
       "status": "upcoming",
-      "equipes": [],
+      "equipes": [
+        {
+          "team_id": 878,
+          "nome": "Rex Regum Qeon"
+        },
+        {
+          "team_id": 23700,
+          "nome": "GAM Esports"
+        }
+      ],
       "url": "https://www.vlr.gg/800953"
     },
     "800954": {

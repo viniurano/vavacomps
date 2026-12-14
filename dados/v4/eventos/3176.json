@@ -69,9 +69,256 @@
     "nome_evento": "VCT 2027 EMEA Kickoff",
     "regiao": "emea",
     "subregiao": null,
-    "ultima_sincronizacao": "2026-12-13T17:32:46.068540+00:00",
+    "ultima_sincronizacao": "2026-12-14T07:51:48.144798+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },
-  "partidas": {}
+  "partidas": {
+    "801905": {
+      "serie_id": 801905,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [
+        {
+          "team_id": 23069,
+          "nome": "Mix My Miks"
+        },
+        {
+          "team_id": 12694,
+          "nome": "Gentle Mates"
+        }
+      ],
+      "url": "https://www.vlr.gg/801905"
+    },
+    "801907": {
+      "serie_id": 801907,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [
+        {
+          "team_id": 1001,
+          "nome": "Team Heretics"
+        },
+        {
+          "team_id": 14461,
+          "nome": "Barça eSports"
+        }
+      ],
+      "url": "https://www.vlr.gg/801907"
+    },
+    "801908": {
+      "serie_id": 801908,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [
+        {
+          "team_id": 2593,
+          "nome": "FNATIC"
+        },
+        {
+          "team_id": 397,
+          "nome": "BBL Esports"
+        }
+      ],
+      "url": "https://www.vlr.gg/801908"
+    },
+    "801906": {
+      "serie_id": 801906,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [
+        {
+          "team_id": 7967,
+          "nome": "Mandatory"
+        },
+        {
+          "team_id": 4572,
+          "nome": "Galatasaray Esports"
+        }
+      ],
+      "url": "https://www.vlr.gg/801906"
+    },
+    "801922": {
+      "serie_id": 801922,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801922"
+    },
+    "801933": {
+      "serie_id": 801933,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801933"
+    },
+    "801932": {
+      "serie_id": 801932,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801932"
+    },
+    "801931": {
+      "serie_id": 801931,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801931"
+    },
+    "801930": {
+      "serie_id": 801930,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801930"
+    },
+    "801929": {
+      "serie_id": 801929,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801929"
+    },
+    "801928": {
+      "serie_id": 801928,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801928"
+    },
+    "801927": {
+      "serie_id": 801927,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801927"
+    },
+    "801926": {
+      "serie_id": 801926,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801926"
+    },
+    "801925": {
+      "serie_id": 801925,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801925"
+    },
+    "801924": {
+      "serie_id": 801924,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801924"
+    },
+    "801923": {
+      "serie_id": 801923,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801923"
+    },
+    "801920": {
+      "serie_id": 801920,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801920"
+    },
+    "801921": {
+      "serie_id": 801921,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801921"
+    },
+    "801919": {
+      "serie_id": 801919,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801919"
+    },
+    "801918": {
+      "serie_id": 801918,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801918"
+    },
+    "801917": {
+      "serie_id": 801917,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801917"
+    },
+    "801916": {
+      "serie_id": 801916,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801916"
+    },
+    "801915": {
+      "serie_id": 801915,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801915"
+    },
+    "801914": {
+      "serie_id": 801914,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801914"
+    },
+    "801913": {
+      "serie_id": 801913,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801913"
+    },
+    "801912": {
+      "serie_id": 801912,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801912"
+    },
+    "801911": {
+      "serie_id": 801911,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801911"
+    },
+    "801910": {
+      "serie_id": 801910,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801910"
+    },
+    "801909": {
+      "serie_id": 801909,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801909"
+    },
+    "801934": {
+      "serie_id": 801934,
+      "data": "2027-01-20",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801934"
+    }
+  }
 }

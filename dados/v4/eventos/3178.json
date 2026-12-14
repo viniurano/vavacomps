@@ -59,9 +59,245 @@
     "nome_evento": "VCT 2027 Americas Kickoff",
     "regiao": "americas",
     "subregiao": null,
-    "ultima_sincronizacao": "2026-12-13T17:32:45.825986+00:00",
+    "ultima_sincronizacao": "2026-12-14T07:50:55.626353+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },
-  "partidas": {}
+  "partidas": {
+    "801939": {
+      "serie_id": 801939,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [
+        {
+          "team_id": 2359,
+          "nome": "LEVIATÁN"
+        },
+        {
+          "team_id": 7386,
+          "nome": "MIBR"
+        }
+      ],
+      "url": "https://www.vlr.gg/801939"
+    },
+    "801955": {
+      "serie_id": 801955,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801955"
+    },
+    "801968": {
+      "serie_id": 801968,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801968"
+    },
+    "801967": {
+      "serie_id": 801967,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801967"
+    },
+    "801966": {
+      "serie_id": 801966,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801966"
+    },
+    "801965": {
+      "serie_id": 801965,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801965"
+    },
+    "801964": {
+      "serie_id": 801964,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801964"
+    },
+    "801963": {
+      "serie_id": 801963,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801963"
+    },
+    "801962": {
+      "serie_id": 801962,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801962"
+    },
+    "801961": {
+      "serie_id": 801961,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801961"
+    },
+    "801960": {
+      "serie_id": 801960,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801960"
+    },
+    "801959": {
+      "serie_id": 801959,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801959"
+    },
+    "801958": {
+      "serie_id": 801958,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801958"
+    },
+    "801957": {
+      "serie_id": 801957,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801957"
+    },
+    "801956": {
+      "serie_id": 801956,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801956"
+    },
+    "801954": {
+      "serie_id": 801954,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801954"
+    },
+    "801940": {
+      "serie_id": 801940,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801940"
+    },
+    "801953": {
+      "serie_id": 801953,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801953"
+    },
+    "801952": {
+      "serie_id": 801952,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801952"
+    },
+    "801951": {
+      "serie_id": 801951,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801951"
+    },
+    "801950": {
+      "serie_id": 801950,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801950"
+    },
+    "801949": {
+      "serie_id": 801949,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801949"
+    },
+    "801948": {
+      "serie_id": 801948,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801948"
+    },
+    "801947": {
+      "serie_id": 801947,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801947"
+    },
+    "801946": {
+      "serie_id": 801946,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801946"
+    },
+    "801945": {
+      "serie_id": 801945,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801945"
+    },
+    "801944": {
+      "serie_id": 801944,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801944"
+    },
+    "801943": {
+      "serie_id": 801943,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801943"
+    },
+    "801942": {
+      "serie_id": 801942,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [
+        {
+          "team_id": 9353,
+          "nome": "Shopify Rebellion Black"
+        },
+        {
+          "team_id": 2,
+          "nome": "Sentinels"
+        }
+      ],
+      "url": "https://www.vlr.gg/801942"
+    },
+    "801941": {
+      "serie_id": 801941,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801941"
+    },
+    "801969": {
+      "serie_id": 801969,
+      "data": "2027-01-14",
+      "status": "completed",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801969"
+    }
+  }
 }
