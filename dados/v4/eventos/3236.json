@@ -29,7 +29,7 @@
     "nome_evento": "VCT 2027 Pacific Kickoff Last Chance",
     "regiao": "pacific",
     "subregiao": null,
-    "ultima_sincronizacao": "2026-12-15T05:03:50.672905+00:00",
+    "ultima_sincronizacao": "2026-12-16T01:08:00.012994+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },
@@ -38,14 +38,32 @@
       "serie_id": 801733,
       "data": "2026-12-17",
       "status": "upcoming",
-      "equipes": [],
+      "equipes": [
+        {
+          "team_id": 17180,
+          "nome": "Revenant XSpark"
+        },
+        {
+          "team_id": 623,
+          "nome": "Sharper Esports"
+        }
+      ],
       "url": "https://www.vlr.gg/801733"
     },
     "801734": {
       "serie_id": 801734,
       "data": "2026-12-17",
       "status": "upcoming",
-      "equipes": [],
+      "equipes": [
+        {
+          "team_id": 21594,
+          "nome": "Kryon Esports"
+        },
+        {
+          "team_id": 22234,
+          "nome": "MeatZn"
+        }
+      ],
       "url": "https://www.vlr.gg/801734"
     },
     "801735": {
