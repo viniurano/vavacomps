@@ -50,6 +50,11 @@
       "team_id": 9353,
       "nome": "Shopify Rebellion Black",
       "mapas": []
+    },
+    "367": {
+      "team_id": 367,
+      "nome": "9z Globant",
+      "mapas": []
     }
   },
   "series": {},
@@ -59,7 +64,7 @@
     "nome_evento": "VCT 2027 Americas Kickoff",
     "regiao": "americas",
     "subregiao": null,
-    "ultima_sincronizacao": "2026-12-16T21:42:26.380236+00:00",
+    "ultima_sincronizacao": "2026-12-17T02:21:54.145106+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },
@@ -91,7 +96,16 @@
       "serie_id": 801940,
       "data": "2027-01-14",
       "status": "upcoming",
-      "equipes": [],
+      "equipes": [
+        {
+          "team_id": 367,
+          "nome": "9z Globant"
+        },
+        {
+          "team_id": 15072,
+          "nome": "2Game Esports"
+        }
+      ],
       "url": "https://www.vlr.gg/801940"
     },
     "801941": {

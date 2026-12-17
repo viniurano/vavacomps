@@ -10,6 +10,11 @@
       "team_id": 5038,
       "nome": "YFP",
       "mapas": []
+    },
+    "23777": {
+      "team_id": 23777,
+      "nome": "LEONES",
+      "mapas": []
     }
   },
   "series": {},
@@ -19,7 +24,7 @@
     "nome_evento": "VCT 2027 America Kickoff Last Chance Qualifier",
     "regiao": "americas",
     "subregiao": null,
-    "ultima_sincronizacao": "2026-12-16T21:42:15.484179+00:00",
+    "ultima_sincronizacao": "2026-12-17T02:21:41.709359+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },
@@ -44,14 +49,32 @@
       "serie_id": 799042,
       "data": "2026-12-17",
       "status": "upcoming",
-      "equipes": [],
+      "equipes": [
+        {
+          "team_id": 23777,
+          "nome": "LEONES"
+        },
+        {
+          "team_id": 5038,
+          "nome": "YFP"
+        }
+      ],
       "url": "https://www.vlr.gg/799042"
     },
     "799043": {
       "serie_id": 799043,
       "data": "2026-12-17",
       "status": "upcoming",
-      "equipes": [],
+      "equipes": [
+        {
+          "team_id": 23777,
+          "nome": "LEONES"
+        },
+        {
+          "team_id": 18622,
+          "nome": "ELEVATE"
+        }
+      ],
       "url": "https://www.vlr.gg/799043"
     },
     "799044": {
