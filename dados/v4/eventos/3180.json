@@ -24,7 +24,7 @@
     "nome_evento": "VCT 2027 America Kickoff Last Chance Qualifier",
     "regiao": "americas",
     "subregiao": null,
-    "ultima_sincronizacao": "2026-12-17T02:21:41.709359+00:00",
+    "ultima_sincronizacao": "2026-12-17T09:43:35.074550+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },
@@ -63,7 +63,7 @@
     },
     "799043": {
       "serie_id": 799043,
-      "data": "2026-12-17",
+      "data": "2026-12-18",
       "status": "upcoming",
       "equipes": [
         {
