@@ -182,7 +182,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3178/vct-2027-americas-kickoff",
       "scope": "main",
-      "last_sync_at": "2026-12-18T00:33:12.383164+00:00",
+      "last_sync_at": "2026-12-18T06:32:47.653359+00:00",
       "teams_count": 11,
       "matches_count": 31
     },
@@ -212,7 +212,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3182/vct-2027-china-kickoff",
       "scope": "main",
-      "last_sync_at": "2026-12-18T00:33:12.529892+00:00",
+      "last_sync_at": "2026-12-18T06:32:48.114406+00:00",
       "teams_count": 10,
       "matches_count": 0
     },
@@ -227,7 +227,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3176/vct-2027-emea-kickoff",
       "scope": "main",
-      "last_sync_at": "2026-12-18T00:33:23.001454+00:00",
+      "last_sync_at": "2026-12-18T06:32:58.950176+00:00",
       "teams_count": 12,
       "matches_count": 31
     },
@@ -242,7 +242,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3181/vct-2027-pacific-kickoff",
       "scope": "main",
-      "last_sync_at": "2026-12-18T00:33:33.742936+00:00",
+      "last_sync_at": "2026-12-18T06:33:10.778532+00:00",
       "teams_count": 11,
       "matches_count": 31
     },
@@ -257,7 +257,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3180/vct-2027-america-kickoff-last-chance-qualifier",
       "scope": "qualifier",
-      "last_sync_at": "2026-12-18T00:33:01.884244+00:00",
+      "last_sync_at": "2026-12-18T06:32:36.721682+00:00",
       "teams_count": 3,
       "matches_count": 4
     },
@@ -272,7 +272,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3236/vct-2027-pacific-kickoff-last-chance",
       "scope": "main",
-      "last_sync_at": "2026-12-18T00:33:35.879780+00:00",
+      "last_sync_at": "2026-12-18T06:33:13.253378+00:00",
       "teams_count": 4,
       "matches_count": 6
     },
@@ -377,7 +377,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3192/vct-2027-pacific-cups-1",
       "scope": "main",
-      "last_sync_at": "2026-12-18T00:33:23.147632+00:00",
+      "last_sync_at": "2026-12-18T06:32:59.427425+00:00",
       "teams_count": 0,
       "matches_count": 0
     },
@@ -392,7 +392,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3193/vct-2027-pacific-cups-2",
       "scope": "main",
-      "last_sync_at": "2026-12-18T00:33:23.269565+00:00",
+      "last_sync_at": "2026-12-18T06:32:59.884149+00:00",
       "teams_count": 0,
       "matches_count": 0
     }
@@ -1446,5 +1446,5 @@
       ]
     }
   ],
-  "last_sync_at": "2026-12-18T00:33:35.885946+00:00"
+  "last_sync_at": "2026-12-18T06:33:13.259330+00:00"
 }
