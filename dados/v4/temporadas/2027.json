@@ -182,7 +182,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3178/vct-2027-americas-kickoff",
       "scope": "main",
-      "last_sync_at": "2026-12-19T07:51:41.544016+00:00",
+      "last_sync_at": "2026-12-19T14:07:08.705402+00:00",
       "teams_count": 12,
       "matches_count": 31
     },
@@ -212,7 +212,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3182/vct-2027-china-kickoff",
       "scope": "main",
-      "last_sync_at": "2026-12-19T07:51:41.740536+00:00",
+      "last_sync_at": "2026-12-19T14:07:09.377799+00:00",
       "teams_count": 10,
       "matches_count": 0
     },
@@ -227,7 +227,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3176/vct-2027-emea-kickoff",
       "scope": "main",
-      "last_sync_at": "2026-12-19T07:51:52.287390+00:00",
+      "last_sync_at": "2026-12-19T14:07:20.300497+00:00",
       "teams_count": 12,
       "matches_count": 31
     },
@@ -242,7 +242,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3181/vct-2027-pacific-kickoff",
       "scope": "main",
-      "last_sync_at": "2026-12-19T07:52:03.239819+00:00",
+      "last_sync_at": "2026-12-19T14:07:32.287792+00:00",
       "teams_count": 11,
       "matches_count": 31
     },
@@ -272,7 +272,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3236/vct-2027-pacific-kickoff-last-chance",
       "scope": "main",
-      "last_sync_at": "2026-12-19T07:52:05.430651+00:00",
+      "last_sync_at": "2026-12-19T14:07:36.209686+00:00",
       "teams_count": 4,
       "matches_count": 6
     },
@@ -377,7 +377,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3192/vct-2027-pacific-cups-1",
       "scope": "main",
-      "last_sync_at": "2026-12-19T07:51:52.510931+00:00",
+      "last_sync_at": "2026-12-19T14:07:20.857039+00:00",
       "teams_count": 0,
       "matches_count": 0
     },
@@ -392,7 +392,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3193/vct-2027-pacific-cups-2",
       "scope": "main",
-      "last_sync_at": "2026-12-19T07:51:52.689388+00:00",
+      "last_sync_at": "2026-12-19T14:07:21.391923+00:00",
       "teams_count": 0,
       "matches_count": 0
     }
@@ -1447,5 +1447,5 @@
       ]
     }
   ],
-  "last_sync_at": "2026-12-19T07:52:05.436163+00:00"
+  "last_sync_at": "2026-12-19T14:07:36.212908+00:00"
 }
