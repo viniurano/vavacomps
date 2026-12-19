@@ -55,6 +55,11 @@
       "team_id": 367,
       "nome": "9z Globant",
       "mapas": []
+    },
+    "5038": {
+      "team_id": 5038,
+      "nome": "YFP",
+      "mapas": []
     }
   },
   "series": {},
@@ -64,7 +69,7 @@
     "nome_evento": "VCT 2027 Americas Kickoff",
     "regiao": "americas",
     "subregiao": null,
-    "ultima_sincronizacao": "2026-12-19T02:06:24.625225+00:00",
+    "ultima_sincronizacao": "2026-12-19T07:51:41.543385+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },
@@ -112,7 +117,16 @@
       "serie_id": 801941,
       "data": "2027-01-15",
       "status": "upcoming",
-      "equipes": [],
+      "equipes": [
+        {
+          "team_id": 2355,
+          "nome": "KRÜ Esports"
+        },
+        {
+          "team_id": 5038,
+          "nome": "YFP"
+        }
+      ],
       "url": "https://www.vlr.gg/801941"
     },
     "801942": {
