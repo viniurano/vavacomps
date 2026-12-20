@@ -69,18 +69,11 @@
     "nome_evento": "VCT 2027 Americas Kickoff",
     "regiao": "americas",
     "subregiao": null,
-    "ultima_sincronizacao": "2026-12-20T06:15:53.928814+00:00",
+    "ultima_sincronizacao": "2026-12-20T13:16:24.042078+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },
   "partidas": {
-    "801967": {
-      "serie_id": 801967,
-      "data": "2027-01-03",
-      "status": "upcoming",
-      "equipes": [],
-      "url": "https://www.vlr.gg/801967"
-    },
     "801939": {
       "serie_id": 801939,
       "data": "2027-01-14",
@@ -291,6 +284,13 @@
       "status": "upcoming",
       "equipes": [],
       "url": "https://www.vlr.gg/801959"
+    },
+    "801967": {
+      "serie_id": 801967,
+      "data": "2027-02-03",
+      "status": "upcoming",
+      "equipes": [],
+      "url": "https://www.vlr.gg/801967"
     },
     "801949": {
       "serie_id": 801949,

@@ -55,6 +55,11 @@
       "team_id": 17167,
       "nome": "Xipto Esports",
       "mapas": []
+    },
+    "623": {
+      "team_id": 623,
+      "nome": "Sharper Esports",
+      "mapas": []
     }
   },
   "series": {},
@@ -64,7 +69,7 @@
     "nome_evento": "VCT 2027 Pacific Kickoff",
     "regiao": "pacific",
     "subregiao": null,
-    "ultima_sincronizacao": "2026-12-20T06:16:15.514354+00:00",
+    "ultima_sincronizacao": "2026-12-20T13:16:47.360739+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },
@@ -121,7 +126,16 @@
       "serie_id": 800954,
       "data": "2027-01-12",
       "status": "upcoming",
-      "equipes": [],
+      "equipes": [
+        {
+          "team_id": 623,
+          "nome": "Sharper Esports"
+        },
+        {
+          "team_id": 17167,
+          "nome": "Xipto Esports"
+        }
+      ],
       "url": "https://www.vlr.gg/800954"
     },
     "800955": {
