@@ -182,7 +182,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3178/vct-2027-americas-kickoff",
       "scope": "main",
-      "last_sync_at": "2026-12-21T08:51:07.658362+00:00",
+      "last_sync_at": "2026-12-21T18:54:38.457314+00:00",
       "teams_count": 12,
       "matches_count": 31
     },
@@ -212,7 +212,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3182/vct-2027-china-kickoff",
       "scope": "main",
-      "last_sync_at": "2026-12-21T08:51:08.125002+00:00",
+      "last_sync_at": "2026-12-21T18:54:38.717874+00:00",
       "teams_count": 12,
       "matches_count": 0
     },
@@ -227,7 +227,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3176/vct-2027-emea-kickoff",
       "scope": "main",
-      "last_sync_at": "2026-12-21T08:51:18.955854+00:00",
+      "last_sync_at": "2026-12-21T18:54:49.352303+00:00",
       "teams_count": 12,
       "matches_count": 31
     },
@@ -242,7 +242,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3181/vct-2027-pacific-kickoff",
       "scope": "main",
-      "last_sync_at": "2026-12-21T08:51:30.751741+00:00",
+      "last_sync_at": "2026-12-21T18:55:00.622897+00:00",
       "teams_count": 12,
       "matches_count": 31
     },
@@ -377,7 +377,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3192/vct-2027-pacific-cups-1",
       "scope": "main",
-      "last_sync_at": "2026-12-21T08:51:19.454438+00:00",
+      "last_sync_at": "2026-12-21T18:54:49.651932+00:00",
       "teams_count": 0,
       "matches_count": 0
     },
@@ -392,7 +392,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3193/vct-2027-pacific-cups-2",
       "scope": "main",
-      "last_sync_at": "2026-12-21T08:51:19.914685+00:00",
+      "last_sync_at": "2026-12-21T18:54:50.043092+00:00",
       "teams_count": 0,
       "matches_count": 0
     }
@@ -756,7 +756,7 @@
     },
     {
       "team_id": 4572,
-      "name": "Galatasaray Esports",
+      "name": "Galatasaray",
       "region": "emea",
       "subregion": null,
       "events": [
@@ -1466,5 +1466,5 @@
       ]
     }
   ],
-  "last_sync_at": "2026-12-21T08:51:30.757673+00:00"
+  "last_sync_at": "2026-12-21T18:55:00.628759+00:00"
 }

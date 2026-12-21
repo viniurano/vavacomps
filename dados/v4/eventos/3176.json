@@ -53,7 +53,7 @@
     },
     "4572": {
       "team_id": 4572,
-      "nome": "Galatasaray Esports",
+      "nome": "Galatasaray",
       "mapas": []
     },
     "23069": {
@@ -69,7 +69,7 @@
     "nome_evento": "VCT 2027 EMEA Kickoff",
     "regiao": "emea",
     "subregiao": null,
-    "ultima_sincronizacao": "2026-12-21T08:51:18.955398+00:00",
+    "ultima_sincronizacao": "2026-12-21T18:54:49.314004+00:00",
     "status_catalogo": "upcoming",
     "coleta_finalizada": false
   },
@@ -101,7 +101,7 @@
         },
         {
           "team_id": 4572,
-          "nome": "Galatasaray Esports"
+          "nome": "Galatasaray"
         }
       ],
       "url": "https://www.vlr.gg/801906"
