@@ -182,7 +182,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3178/vct-2027-americas-kickoff",
       "scope": "main",
-      "last_sync_at": "2027-01-02T11:26:17.275299+00:00",
+      "last_sync_at": "2027-01-02T18:20:21.981936+00:00",
       "teams_count": 12,
       "matches_count": 31
     },
@@ -212,7 +212,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3182/vct-2027-china-kickoff",
       "scope": "main",
-      "last_sync_at": "2027-01-02T11:27:00.158163+00:00",
+      "last_sync_at": "2027-01-02T18:21:05.431722+00:00",
       "teams_count": 12,
       "matches_count": 31
     },
@@ -227,7 +227,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3176/vct-2027-emea-kickoff",
       "scope": "main",
-      "last_sync_at": "2027-01-02T11:27:10.801002+00:00",
+      "last_sync_at": "2027-01-02T18:21:16.244354+00:00",
       "teams_count": 12,
       "matches_count": 31
     },
@@ -242,7 +242,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3181/vct-2027-pacific-kickoff",
       "scope": "main",
-      "last_sync_at": "2027-01-02T11:27:21.931260+00:00",
+      "last_sync_at": "2027-01-02T18:21:27.995130+00:00",
       "teams_count": 12,
       "matches_count": 31
     },
@@ -377,7 +377,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3192/vct-2027-pacific-cups-1",
       "scope": "main",
-      "last_sync_at": "2027-01-02T11:27:11.102053+00:00",
+      "last_sync_at": "2027-01-02T18:21:16.707448+00:00",
       "teams_count": 0,
       "matches_count": 0
     },
@@ -392,7 +392,7 @@
       "status": "upcoming",
       "url": "https://www.vlr.gg/event/3193/vct-2027-pacific-cups-2",
       "scope": "main",
-      "last_sync_at": "2027-01-02T11:27:11.344979+00:00",
+      "last_sync_at": "2027-01-02T18:21:17.156571+00:00",
       "teams_count": 0,
       "matches_count": 0
     }
@@ -1466,5 +1466,5 @@
       ]
     }
   ],
-  "last_sync_at": "2027-01-02T11:27:21.940000+00:00"
+  "last_sync_at": "2027-01-02T18:21:28.001858+00:00"
 }
